@@ -12,6 +12,10 @@ type Visits = Record<string, Visit>;
 const storageKey = 'onsen-atlas:visits';
 const categories = ['全部温泉', '经典名汤', '山野秘汤', '我的足迹'];
 
+function locationOf(onsen: OnsenSummary) {
+  return onsen.region === onsen.prefecture ? onsen.region : onsen.region + ' · ' + onsen.prefecture;
+}
+
 function readVisits(): Visits {
   try {
     const value: unknown = JSON.parse(localStorage.getItem(storageKey) ?? '{}');
@@ -60,9 +64,9 @@ function Detail({ onsen, close, visit, update }: {
       <article className="detail">
         <header className={'detail-header ' + onsen.theme}>
           <button type="button" className="close" title="关闭详情" autoFocus onClick={close}><X size={20} /></button>
-          <span className="location"><MapPin size={15} />{onsen.region} · {onsen.prefecture}</span>
+          <span className="location"><MapPin size={15} />{locationOf(onsen)}</span>
           <h2>{onsen.name}</h2>
-          <span>{onsen.japanese}</span>
+          {onsen.name !== onsen.japanese && <span>{onsen.japanese}</span>}
         </header>
         <div className="detail-content">
           <p>{onsen.summary}</p>
@@ -146,7 +150,7 @@ function App() {
       <header className="site-header">
         <div className="header-inner">
           <a href="./" className="brand"><span className="brand-icon"><Flame size={21} /></span>日本温泉手帐</a>
-          <a className="header-link" href="#catalog" onClick={() => setCategory('我的足迹')}><Bookmark size={17} /> 我的足迹</a>
+          <a className="header-link" href="#catalog" onClick={() => { reset(); setCategory('我的足迹'); }}><Bookmark size={17} /> 我的足迹</a>
         </div>
       </header>
       <main className="shell">
@@ -193,7 +197,7 @@ function App() {
                   {visits[onsen.id] && <span className="visit">{visits[onsen.id] === 'visited' ? '已打卡' : '想去'}</span>}
                 </div>
                 <div className="card-body">
-                  <div className="location"><MapPin size={14} />{onsen.region} · {onsen.prefecture}</div>
+                  <div className="location"><MapPin size={14} />{locationOf(onsen)}</div>
                   <h3><button className="card-title" onClick={() => setSelected(onsen)}>{onsen.name}</button></h3>
                   <div className="tags">{onsen.qualities.map((name) => <span key={name}>{name}</span>)}</div>
                   <p>{onsen.summary}</p>
