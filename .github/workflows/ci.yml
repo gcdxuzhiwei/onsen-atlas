@@ -1,0 +1,47 @@
+name: Test and build image
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - name: Build container
+        run: docker build --tag "onsen-atlas:${GITHUB_SHA}" .
+      - name: Verify container startup
+        shell: bash
+        run: |
+          container=$(docker run -d -p 127.0.0.1:8080:8080 "onsen-atlas:${GITHUB_SHA}")
+          trap 'docker logs "$container"; docker rm -f "$container" >/dev/null' EXIT
+          curl -fsS --retry 12 --retry-delay 1 --retry-connrefused http://127.0.0.1:8080/api/health
+          curl -fsS http://127.0.0.1:8080/ -o /tmp/onsen-home.html
+          grep -q 'id="root"' /tmp/onsen-home.html
+          curl -fsS http://127.0.0.1:8080/api/onsen/oirase -o /tmp/onsen-detail.json
+          node -e 'if (require("/tmp/onsen-detail.json").id !== "oirase") process.exit(1)'
+      - name: Export image
+        if: github.event_name == 'push'
+        run: docker save "onsen-atlas:${GITHUB_SHA}" | gzip > onsen-atlas-image.tar.gz
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push'
+        with:
+          name: onsen-atlas-image
+          path: onsen-atlas-image.tar.gz
+          if-no-files-found: error
+          retention-days: 7

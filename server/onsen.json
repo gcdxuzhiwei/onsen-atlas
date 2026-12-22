@@ -1,0 +1,204 @@
+[
+  {
+    "id": "kusatsu",
+    "name": "草津温泉",
+    "japanese": "草津温泉",
+    "region": "关东甲信越",
+    "prefecture": "群马县",
+    "category": "经典名汤",
+    "qualities": [
+      "硫磺泉",
+      "酸性泉",
+      "硫酸盐泉"
+    ],
+    "summary": "湯畑的蒸汽沿木槽升腾，温泉街可以步行慢慢逛。想体验不同源泉，可以从镇中心的浴场开始。",
+    "highlights": [
+      "湯畑夜景",
+      "共同浴场"
+    ],
+    "theme": "amber",
+    "sourceName": "湯畑源泉",
+    "analysis": "湯畑源泉 pH 2.0（2023 年分析），泉质为酸性、含硫磺的硫酸盐与氯化物泉。",
+    "access": "从 JR 长野原草津口站换乘巴士，在草津温泉巴士总站下车。",
+    "season": "四季皆可安排，冬季注意积雪和结冰。",
+    "bath": "町内有多处共同浴场，部分向游客开放。",
+    "tattoo": "按所选浴场确认。",
+    "sources": [
+      {
+        "label": "草津町温泉介绍",
+        "url": "https://www.town.kusatsu.gunma.jp/s013/040/020/1485254967207/index.html"
+      },
+      {
+        "label": "群马县温泉文化调查",
+        "url": "https://www.pref.gunma.jp/uploaded/attachment/700476.pdf#page=85"
+      }
+    ]
+  },
+  {
+    "id": "oirase",
+    "name": "奥入濑溪流温泉",
+    "japanese": "奥入瀬渓流温泉",
+    "region": "东北",
+    "prefecture": "青森县",
+    "category": "山野秘汤",
+    "qualities": [
+      "单纯泉"
+    ],
+    "summary": "以烧山为落脚点，沿溪流看瀑布、苔石与林木。溪畔的露天浴场适合放在散步之后。",
+    "highlights": [
+      "溪谷散步",
+      "林间露天浴"
+    ],
+    "theme": "jade",
+    "sourceName": "猿仓附近源泉供水",
+    "analysis": "青森县旧版指南记录奥入濑溪流酒店 pH 6.21、泉温 56 ℃，数值适用于该资料所列设施。",
+    "access": "八户站有酒店送迎和公共巴士选项。青森站有需预约的付费酒店接驳，查阅酒店当季班表。",
+    "season": "春夏看新绿，秋季看红叶。冬季可看雪景，交通及接驳按当季安排。",
+    "bath": "附近有温泉旅馆。预约私汤时核实使用对象、开放日期和费用。",
+    "tattoo": "各浴场规则需单独确认。",
+    "sources": [
+      {
+        "label": "星野温泉地介绍",
+        "url": "https://hoshinoresorts.com/ja/sp/onsen/tohoku/oirasekeiryu/"
+      },
+      {
+        "label": "酒店交通与接驳",
+        "url": "https://hoshinoresorts.com/ja/hotels/oirasekeiryu/access/"
+      },
+      {
+        "label": "青森县温泉指南",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/ka-renkei/files/2016-0330-1740.pdf"
+      }
+    ]
+  },
+  {
+    "id": "nikko",
+    "name": "奥日光汤元温泉",
+    "japanese": "奥日光湯元温泉",
+    "region": "关东甲信越",
+    "prefecture": "栃木县",
+    "category": "山野秘汤",
+    "qualities": [
+      "硫磺泉"
+    ],
+    "summary": "在汤之湖北岸泡一池乳白色的硫磺泉。可以和湖畔、战场原一起安排，也适合单独住一晚。",
+    "highlights": [
+      "高原湖畔",
+      "乳白硫磺泉"
+    ],
+    "theme": "blue",
+    "sourceName": "汤元温泉源泉",
+    "access": "从 JR 日光站或东武日光站乘湯元温泉方向巴士，官方观光页参考约 90 分钟。",
+    "season": "暖季适合徒步，秋季可看山林变色。冬季足汤休业。",
+    "bath": "有日归设施和旅馆，日归时段以设施公告为准。",
+    "tattoo": "按所选浴场确认。",
+    "sources": [
+      {
+        "label": "日光市观光协会",
+        "url": "https://www.nikko-kankou.org/spot/17"
+      },
+      {
+        "label": "汤元温泉旅馆协会",
+        "url": "https://www.nikkoyumoto.com/spot/"
+      }
+    ]
+  },
+  {
+    "id": "ginzan",
+    "name": "银山温泉",
+    "japanese": "銀山温泉",
+    "region": "东北",
+    "prefecture": "山形县",
+    "category": "经典名汤",
+    "qualities": [
+      "氯化物泉",
+      "硫酸盐泉"
+    ],
+    "summary": "银山川两岸排着木造旅馆，入夜后沿河灯光亮起。从足汤到外汤，可以慢慢走完整条街。",
+    "highlights": [
+      "河畔木造旅馆",
+      "冬季雪景"
+    ],
+    "theme": "plum",
+    "sourceName": "银山温泉足汤所用源泉",
+    "access": "从 JR 大石田站换乘巴士。冬季日归和自驾可能有额外交通管制，查看当季公告。",
+    "season": "冬季有雪景，秋季可散步到温泉街后方的山间步道。",
+    "bath": "部分旅馆和浴场提供日归入浴，先核实开放时间。",
+    "tattoo": "按所选浴场确认。",
+    "sources": [
+      {
+        "label": "银山温泉官方泉质",
+        "url": "https://www.ginzanonsen.jp/ginzan/component.html"
+      },
+      {
+        "label": "银山温泉官方交通",
+        "url": "https://www.ginzanonsen.jp/access/"
+      }
+    ]
+  },
+  {
+    "id": "noboribetsu",
+    "name": "登别温泉",
+    "japanese": "登別温泉",
+    "region": "北海道",
+    "prefecture": "北海道",
+    "category": "经典名汤",
+    "qualities": [
+      "硫磺泉",
+      "氯化物泉",
+      "酸性泉",
+      "硫酸盐泉"
+    ],
+    "summary": "从地狱谷的蒸汽步道走回温泉街，在同一温泉地体验不同泉质。选旅馆时，可以先看它的浴场引了哪口泉。",
+    "highlights": [
+      "地狱谷",
+      "多种泉质"
+    ],
+    "theme": "stone",
+    "sourceName": "地狱谷周边多处源泉",
+    "access": "由 JR 登别站转乘前往登别温泉的巴士。",
+    "season": "温泉街四季可游，散步步道随天气和季节调整开放。",
+    "bath": "温泉旅馆各自使用不同源泉，日归项目请查看设施官网。",
+    "tattoo": "按所选浴场确认。",
+    "sources": [
+      {
+        "label": "北海道官方观光站",
+        "url": "https://www.visit-hokkaido.jp/spa/spot/detail_10614.html"
+      },
+      {
+        "label": "登别观光协会",
+        "url": "https://noboribetsu-spa.jp/story/"
+      }
+    ]
+  },
+  {
+    "id": "kurokawa",
+    "name": "黑川温泉",
+    "japanese": "黒川温泉",
+    "region": "九州",
+    "prefecture": "熊本县",
+    "category": "经典名汤",
+    "qualities": [],
+    "summary": "山间小河串起旅馆与露天浴场。买一枚入汤手形，可以在参与的浴场里选几处泡汤。",
+    "highlights": [
+      "入汤手形",
+      "山间露天浴"
+    ],
+    "theme": "cedar",
+    "sourceName": "各旅馆使用的源泉不同",
+    "access": "可从福冈搭乘高速巴士，或参考熊本、由布院方向的九州横断巴士，按班次预约。",
+    "season": "春秋适合沿河漫步，冬季留意山区道路状况。",
+    "bath": "入汤手形可选 3 处参与露天浴场，开放情况以旅馆公布为准。",
+    "tattoo": "按所选旅馆或浴场确认。",
+    "sources": [
+      {
+        "label": "入汤手形官方说明",
+        "url": "https://kurokawaonsen.or.jp/tegata/"
+      },
+      {
+        "label": "黑川温泉官方问答",
+        "url": "https://www.kurokawaonsen.or.jp/faq/"
+      }
+    ]
+  }
+]

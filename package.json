@@ -1,0 +1,31 @@
+{
+  "name": "onsen-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "dev": "rsbuild dev",
+    "build:api": "tsc -p tsconfig.server.json",
+    "build": "tsc --noEmit && rsbuild build && npm run build:api",
+    "start": "node dist/server/main.js",
+    "test": "npm run build:api && node --test checks/catalog.mjs"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.0",
+    "@nestjs/core": "^11.1.0",
+    "@nestjs/platform-express": "^11.1.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "^1.7.0",
+    "@rsbuild/plugin-react": "^1.4.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "typescript": "~5.9.0"
+  }
+}
