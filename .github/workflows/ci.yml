@@ -35,6 +35,23 @@ jobs:
           grep -q 'id="root"' /tmp/onsen-home.html
           curl -fsS http://127.0.0.1:8080/api/onsen/oirase -o /tmp/onsen-detail.json
           node -e 'if (require("/tmp/onsen-detail.json").id !== "oirase") process.exit(1)'
+      - name: Push verified image to Tencent Cloud TCR
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.TCR_IMAGE != ''
+        shell: bash
+        env:
+          TCR_IMAGE: ${{ vars.TCR_IMAGE }}
+          TCR_USERNAME: ${{ secrets.TCR_USERNAME }}
+          TCR_PASSWORD: ${{ secrets.TCR_PASSWORD }}
+        run: |
+          : "${TCR_USERNAME:?Configure the TCR_USERNAME repository secret}"
+          : "${TCR_PASSWORD:?Configure the TCR_PASSWORD repository secret}"
+          registry="${TCR_IMAGE%%/*}"
+          image="${TCR_IMAGE}:${GITHUB_SHA}"
+          printf '%s' "$TCR_PASSWORD" | docker login "$registry" --username "$TCR_USERNAME" --password-stdin
+          trap 'docker logout "$registry" >/dev/null' EXIT
+          docker tag "onsen-atlas:${GITHUB_SHA}" "$image"
+          docker push "$image"
+          printf '### TCR image\n\n`%s`\n' "$image" >> "$GITHUB_STEP_SUMMARY"
       - name: Export image
         if: github.event_name == 'push'
         shell: bash

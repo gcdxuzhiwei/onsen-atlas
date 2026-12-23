@@ -1,0 +1,927 @@
+{
+  "noboribetsu": {
+    "quality": "硫磺泉、酸性泉、氯化物泉等",
+    "access": "新千岁机场直达约 1 小时 15 分钟",
+    "origin": "新千歳空港",
+    "destination": "登別温泉",
+    "budget": "日归 ¥500–2,500（两馆）· 二食 ¥22,780–30,430/人晚（房型例）",
+    "tattoo": "梦元さぎり湯禁止纹身，其他浴场逐一确认",
+    "spring": "第一滝本馆大浴场提供五种泉质。梦元さぎり湯的一号乙泉为强酸性硫磺泉，另有俗称「目の湯」的明矾泉，两者均为源泉放流。不同浴槽有自己的温度和加水情况。",
+    "route": "新千岁机场乘道南巴士「高速登别温泉 Airport 号」直达，车程约 75 分钟，须提前网上订位。从札幌也可乘 JR 至登别站，在站前①号站台换道南巴士，约 15 分钟到温泉街。",
+    "jr": "全国版 JR Pass 可用于有效范围内的 JR 列车。道南巴士需另外购票，机场直达车也须单独预约。",
+    "tattooDetail": "梦元さぎり湯官方 FAQ 明确拒绝纹身、类似纹身贴和身体彩绘，馆内也没有包场浴池。第一滝本馆的当前公开入浴页面未核实到明确的遮盖规则，可直接向馆方确认具体浴场和房型。",
+    "season": "10 月中下旬可安排地狱谷红叶。冬季适合安排雪景和泡汤，大汤沼停车场及周边部分线路有冬季关闭，出发前查开放情况。",
+    "bath": "梦元さぎり湯成人单次 ¥500（设施官网价），适合只泡汤。第一滝本馆成人日归通常 ¥2,500，含毛巾；两处的价格与截止入场时间请分开核对。",
+    "stay": "2026-12-22 查楽天：第一滝本馆本馆 Deluxe 和室，双人同住含早晚餐，每人每晚含消费税 ¥22,780–30,430。该价为特定房型样本，独立温泉浴槽须另选符合条件的客房。",
+    "caution": "第一滝本馆的日归「貸切広間」是可休息的包间，官方明确写明没有浴室。想预订私汤或客房温泉，要看具体房型的浴槽和供水说明。",
+    "sources": [
+      {
+        "label": "梦元さぎり湯泉质",
+        "url": "https://sagiriyu-noboribetsu.com/daiyokujou/"
+      },
+      {
+        "label": "梦元さぎり湯收费",
+        "url": "https://sagiriyu-noboribetsu.com/"
+      },
+      {
+        "label": "梦元さぎり湯纹身规定",
+        "url": "https://sagiriyu-noboribetsu.com/contact/"
+      },
+      {
+        "label": "第一滝本馆日归与包间",
+        "url": "https://takimotokan.co.jp/ja/day_spa/"
+      },
+      {
+        "label": "第一滝本馆一泊二食报价样本",
+        "url": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/30109"
+      },
+      {
+        "label": "第一滝本馆温泉",
+        "url": "https://takimotokan.co.jp/ja/spa/"
+      },
+      {
+        "label": "第一滝本馆交通",
+        "url": "https://takimotokan.co.jp/ja/access/"
+      },
+      {
+        "label": "道南巴士机场线",
+        "url": "https://www.donanbus.co.jp/map/newchitose_airport/"
+      },
+      {
+        "label": "登别冬季停车信息",
+        "url": "https://www.npfj.or.jp/branch-list/nobori/"
+      },
+      {
+        "label": "登别红叶",
+        "url": "https://hoshinoresorts.com/jp/cards/guide/pw30r-mjgh/"
+      },
+      {
+        "label": "全国版 JR Pass 适用范围",
+        "url": "https://japanrailpass.net/en/about_jrp/route/"
+      }
+    ]
+  },
+  "kusatsu": {
+    "quality": "代表源泉为酸性高温泉，湯畑含硫磺",
+    "access": "上野至长野原草津口约 2 小时 20 分，再转巴士约 25 分",
+    "origin": "上野駅",
+    "destination": "草津温泉バスターミナル",
+    "budget": "日归或住 1 晚 · 御座之汤成人 ¥900",
+    "tattoo": "草津三汤官方明确接待纹身客",
+    "tattooDetail": "大滝乃汤、御座之汤和西之河原露天风吕的运营方公开确认接待有纹身的客人。其他共同浴场和旅馆按各自公告。",
+    "spring": "湯畑和万代鉱是不同源泉，泉温和成分各异。想比较两个源泉，可看御座之汤的浴池标识。",
+    "route": "从 JR 上野站乘特急至长野原草津口，换 JR 巴士到草津温泉巴士总站。从总站步行去湯畑，住坡上的旅馆可先问是否有站前接送。",
+    "bath": "御座之汤在湯畑旁，试泡可从这里开始。想比较不同温度的浴槽可去大滝乃汤。",
+    "stay": "想过夜可按湯畑步行距离挑旅馆，二食价格以实际日期和人数比价。",
+    "caution": "御座之汤的收费包间是休息室。确认私用浴槽应查具体旅馆或浴场的「貸切風呂」。",
+    "sources": [
+      {
+        "label": "草津三汤交通与纹身问答",
+        "url": "https://onsen-kusatsu.com/ohtakinoyu/faq/"
+      },
+      {
+        "label": "御座之汤票价",
+        "url": "https://onsen-kusatsu.com/gozanoyu/en/"
+      },
+      {
+        "label": "御座之汤设施",
+        "url": "https://onsen-kusatsu.com/gozanoyu/guide/"
+      }
+    ]
+  },
+  "oirase": {
+    "quality": "猿仓附近源泉引汤 · 酒店公布单纯温泉",
+    "access": "青森站酒店接驳约 150 分 · 八户另有送迎",
+    "origin": "青森駅",
+    "destination": "奥入瀬渓流ホテル",
+    "budget": "建议 1–2 晚 · 星野官网展示 ¥18,500/人·晚起",
+    "tattoo": "具体浴场规则待核实",
+    "spring": "青森县旧指南记录的是奥入濑溪流酒店数据。附近多家设施由烧山地区的供水系统引汤，浴场使用状况看各馆公告。",
+    "route": "青森站西口的酒店送迎为收费班次，官方列成人单程 ¥4,000，须提前预约。八户站另有酒店送迎和公共巴士；公共巴士可在「奥入瀬渓流館」下车后步行。",
+    "tattooDetail": "星野集团公开 FAQ 有集团层面的规则。具体能否使用奥入濑溪流酒店某个公用浴场、是否要遮盖，以及包场规则，订房前向该馆确认。",
+    "bath": "奥入濑溪流酒店有渓流露天风吕，部分房型有客房温泉。住客可查看酒店八重九重之汤的开放或包场安排。",
+    "stay": "¥18,500 是酒店官网展示的一晚一人起价，餐食需按预约方案核对。官网苹果餐厅另列成人早餐 ¥3,300、晚餐 ¥6,050，可作为未含餐计划的参考。",
+    "caution": "冬季自驾别把八甲田路线当作常规通道。订接驳前核对上车站，青森站与新青森站是两个站。",
+    "sources": [
+      {
+        "label": "酒店起价与浴场",
+        "url": "https://hoshinoresorts.com/ja/hotels/oirasekeiryu/"
+      },
+      {
+        "label": "酒店接驳",
+        "url": "https://hoshinoresorts.com/ja/hotels/oirasekeiryu/access/"
+      },
+      {
+        "label": "餐食公开价格",
+        "url": "https://hoshinoresorts.com/ja/hotels/oirasekeiryu/dining/"
+      },
+      {
+        "label": "星野集团纹身 FAQ",
+        "url": "https://hoshinoresorts.com/en/sp/faq/hotelinfo/"
+      },
+      {
+        "label": "预订与冬季交通",
+        "url": "https://hoshinoresorts.com/ja/hotels/oirasekeiryu/roomsearch/"
+      }
+    ]
+  },
+  "nikko": {
+    "quality": "白浊硫磺泉",
+    "access": "日光站或东武日光站 · 巴士约 90 分",
+    "origin": "東武日光駅",
+    "destination": "湯元温泉 バス停 栃木県",
+    "budget": "一日或住 1 晚 · 奥日光高原酒店成人日归 ¥1,200",
+    "tattoo": "公共池逐馆确认 · 可查询包场",
+    "tattooDetail": "小西酒店官网公开提供可容纳最多 6 人的包场露天浴槽。纹身使用规则没有在该日归页列明，预约时同时确认。",
+    "route": "从 JR 日光站或东武日光站乘东武巴士的湯元温泉方向班次，经中禅寺湖和战场原后到终点。秋季把道路拥堵和末班车纳入时间。",
+    "jr": "日光进山段由东武巴士运营，请单独查票价和周游券。",
+    "bath": "奥日光高原酒店日归成人 ¥1,200；小西酒店日归成人 ¥1,400 含毛巾，需事先联系。暖季可安排免费足汤「あんよの湯」。",
+    "stay": "有早出徒步计划可选汤之湖北岸旅馆；入住前核对两餐开始时间和巴士停靠点。",
+    "caution": "冬季足汤关闭。旅馆的日归接待会随维护和住宿情况变动。",
+    "sources": [
+      {
+        "label": "日光市交通与设施",
+        "url": "https://www.nikko-kankou.org/spot/17"
+      },
+      {
+        "label": "奥日光高原酒店日归",
+        "url": "https://www.okunikko-kougenhotel.com/index.html"
+      },
+      {
+        "label": "奥日光小西酒店日归与包场",
+        "url": "https://okunikko.co.jp/dayusespa.php"
+      }
+    ]
+  },
+  "ginzan": {
+    "quality": "钠-氯化物·硫酸盐泉（银山足汤资料）",
+    "access": "大石田站 · 路线巴士约 40 分",
+    "origin": "大石田駅",
+    "destination": "銀山温泉",
+    "budget": "半日或住 1 晚 · 住宿按日期报价",
+    "tattoo": "共同浴场和旅馆分开询问",
+    "spring": "银山温泉官网公布足汤地点的温泉资料，泉质是含钠的氯化物·硫酸盐温泉，有轻微硫化氢气味。",
+    "route": "山形新干线在大石田站下车，转银山线巴士到温泉街。当天往返应先确定回大石田的末班车，以及冬季日归入场规则。",
+    "bath": "可从温泉街的和乐足汤和市政府介绍的「しろがね湯」着手。共同浴场开放日和最晚收客以到访时公告为准。",
+    "stay": "要看入夜后的街景，可优先查温泉街内旅馆。比较一泊二食时，同时看旅馆是否提供大石田站送迎。",
+    "caution": "冬季日归入场、自驾停车和接驳可能都有限制，住客与日归客适用的安排分别查官方公告。",
+    "sources": [
+      {
+        "label": "银山温泉泉质",
+        "url": "https://www.ginzanonsen.jp/ginzan/component.html"
+      },
+      {
+        "label": "尾花泽市交通和共同浴场",
+        "url": "https://www.city.obanazawa.yamagata.jp/kanko/kanko-topics/1346"
+      },
+      {
+        "label": "大石田站车程",
+        "url": "https://www.tohoku-sakurakaido.jp/sakaguraonsen/onsen/view/24"
+      }
+    ]
+  },
+  "kurokawa": {
+    "quality": "各宿独立用泉 · 按旅馆查泉质",
+    "access": "熊本站 · 九州横断巴士直达约 3 小时",
+    "origin": "熊本駅",
+    "destination": "黒川温泉",
+    "budget": "日归或住 1 晚 · 单泡 ¥500–800，三汤手形 ¥1,500",
+    "tattoo": "按参与旅馆逐家确认",
+    "route": "从熊本站搭九州横断巴士至黑川温泉。也可查询福冈方向高速巴士；往返车位一并确认，下车后再看旅馆是否提供接送。",
+    "bath": "入汤手形可在参加设施中选择三处，需要先查各馆当日是否接待日归客。只泡一处可在旅馆付成人单次费用。",
+    "stay": "想把三汤安排得宽松可住一晚。多比较附近旅馆的晚餐与外汤接待时间，避免把温泉街所有旅馆视作同一套设施。",
+    "caution": "协会建议 15:00 后留意住宿客优先，遇雨雪时露天浴场可能提前停止接待。",
+    "sources": [
+      {
+        "label": "黑川温泉交通",
+        "url": "https://www.kurokawaonsen.or.jp/access/"
+      },
+      {
+        "label": "黑川温泉入汤和价格 FAQ",
+        "url": "https://www.kurokawaonsen.or.jp/faq/"
+      }
+    ]
+  },
+  "beppu": {
+    "access": "JR 别府站 · 到竹瓦温泉约 10 分钟步行",
+    "origin": "別府駅",
+    "destination": "竹瓦温泉",
+    "budget": "一日或住 1 晚 · 竹瓦普通浴 ¥300，砂浴 ¥1,500",
+    "route": "JR 别府站东口步行约 10 分钟到竹瓦温泉。去铁轮和明矾时另查龟之井巴士等市内线路，别府八汤分布在不同片区。",
+    "bath": "首次可选竹瓦的普通浴。想体验砂浴要按当天到场顺序排队，别府市说明市营砂浴不接受预约。",
+    "stay": "只逛别府站周边可在站前住宿，想连看铁轮蒸汽巷可查铁轮温泉旅馆的含餐方案。",
+    "caution": "普通浴与砂浴分开收费，砂浴拥挤时会提前结束收客。",
+    "sources": [
+      {
+        "label": "别府市竹瓦温泉指南",
+        "url": "https://www1.city.beppu.oita.jp/sisetu/shieionsen/detail4.html"
+      },
+      {
+        "label": "别府八汤温泉道票价",
+        "url": "https://onsendo.beppu-navi.jp/y1/"
+      }
+    ]
+  },
+  "hakone": {
+    "access": "箱根汤本站 · 箱根汤寮接驳约 3 分钟",
+    "origin": "箱根湯本駅",
+    "destination": "箱根湯寮",
+    "budget": "日归或住 1 晚 · 箱根汤寮成人 ¥1,700–2,200（依日期）",
+    "tattoo": "箱根汤寮请查包场露天浴槽规则",
+    "tattooDetail": "箱根汤寮公开提供「花传」包场露天浴槽。预订时直接确认纹身大小和使用范围，以及能否使用公共浴场。",
+    "spring": "箱根汤寮使用塔之泽温泉，设施资料列为碱性单纯温泉。箱根各片区还可见酸性泉、硫磺泉等不同泉质。",
+    "route": "到箱根汤本站后乘设施免费接驳到箱根汤寮。若旅馆位于强罗或芦之湖，需按具体地址另算登山电车、缆车或巴士。",
+    "bath": "箱根汤寮适合日归，可选公共浴场或另订独立露天浴槽。成人公共浴场价格按官网日历跳变。",
+    "stay": "箱根汤本适合善用铁路返程。想泡客房温泉，按具体客房介绍确认浴槽是否使用温泉。",
+    "caution": "查看日历当天价，包场费以每间计费；附加使用大浴场可能另收费。",
+    "sources": [
+      {
+        "label": "箱根汤寮年度票价表",
+        "url": "https://hakoneyuryo.jp/assets/file/publicbathsfees_2604-2703.pdf"
+      },
+      {
+        "label": "箱根汤寮官方新手指南",
+        "url": "https://www.hakoneyuryo.jp/seasonlp/"
+      },
+      {
+        "label": "花传包场预约",
+        "url": "https://www.hakoneyuryo.jp/spa/private/"
+      }
+    ]
+  },
+  "dogo": {
+    "access": "道后温泉站 · 步行约 5 分到本馆",
+    "origin": "道後温泉駅",
+    "destination": "道後温泉本館",
+    "budget": "日归或住 1 晚 · 本馆神之汤成人 ¥700",
+    "route": "抵达松山市后乘市内电车到「道後温泉」站，再经温泉街步行约 5 分钟到本馆。",
+    "bath": "第一次可选道后温泉本馆「神の湯階下」。也可看飞鸟乃汤泉、椿之汤当日营业。",
+    "stay": "要散步多泡一次可住站至本馆一带，选择含餐方案前确认外汤券是否包含。",
+    "caution": "本馆收费随入浴及休息套餐变化。官网的三楼包间本身没有浴槽。",
+    "sources": [
+      {
+        "label": "道后温泉本馆官方票价",
+        "url": "https://dogo.jp/onsen/honkan"
+      },
+      {
+        "label": "松山市观光交通",
+        "url": "https://matsuyama-sightseeing.com/spot/12-2/?lang=tw"
+      }
+    ]
+  },
+  "gero": {
+    "access": "名古屋站 · 特急飞驒约 1 小时 30 分",
+    "origin": "名古屋駅",
+    "destination": "下呂駅",
+    "budget": "半日或住 1 晚 · 白鹭之汤 ¥430 / 三汤手形 ¥1,500",
+    "route": "从名古屋乘 JR 高山本线特急「ひだ」到下吕站。水明馆有按特急到站接客的安排，普通列车旅客可先联系。",
+    "bath": "白鹭之汤为日归公共浴场。若想进多家旅馆浴场，下吕市介绍的汤巡手形可挑三处，开放时段按合作旅馆列表。",
+    "stay": "水明馆可作为一泊二食的对比样本。单独日归入浴每处成人 ¥1,500，住客使用规则另见官网。",
+    "caution": "手形只覆盖参加的浴场。周末查接待时段，别只看旅馆的住宿营业时间。",
+    "sources": [
+      {
+        "label": "下吕市日归价格与手形",
+        "url": "https://www.city.gero.lg.jp/site/kanko/1226.html"
+      },
+      {
+        "label": "水明馆交通",
+        "url": "https://www.suimeikan.co.jp/access/"
+      },
+      {
+        "label": "水明馆大浴场",
+        "url": "https://www.suimeikan.co.jp/hotspring/"
+      }
+    ]
+  },
+  "arima": {
+    "access": "神户电铁有马温泉站 · 步行进入温泉街",
+    "origin": "有馬温泉駅",
+    "destination": "有馬温泉 金の湯",
+    "budget": "半日或住 1 晚 · 金之汤 ¥650–800，两馆券 ¥1,200",
+    "spring": "金之汤是褐色、有盐分的温泉。设施资料说明为了调温会加水；银之汤的泉源和成分需另看各自说明。",
+    "bath": "可从金之汤开始，再用两馆券比较银之汤。门票工作日和休息日不同。",
+    "stay": "想一次体验不同泉质可查旅馆是否同时提供金泉与银泉，房内浴池仍需按房型确认。",
+    "caution": "金之汤与银之汤定休日不同，买两馆券前先查两处当天开门。金之汤券机支持无现金方式，个别其他设施以现场为准。",
+    "sources": [
+      {
+        "label": "有马金之汤票价及用水说明",
+        "url": "https://arimaspa-kingin.jp/kin-01.htm"
+      },
+      {
+        "label": "神户官方有马温泉指南",
+        "url": "https://www.feel-kobe.jp/area-guide/arima/"
+      }
+    ]
+  },
+  "kinosaki": {
+    "access": "京都站 · JR 特急约 2 小时 20 分",
+    "origin": "京都駅",
+    "destination": "城崎温泉駅",
+    "budget": "日归或住 1 晚 · 外汤单次 ¥800 / 一日券 ¥1,500",
+    "tattoo": "观光协会明确城崎外汤允许纹身",
+    "route": "从京都站乘 JR 特急「きのさき」到城崎温泉站。温泉街主要外汤都可步行；有行李可在站边观光中心咨询寄存或送宿。",
+    "bath": "御所之汤可作第一站，再按当天开放情况挑下一处。外汤一日券购买当天可在开放时段内使用。",
+    "stay": "询问旅馆是否提供住客外汤券、有效时段和结账日能否继续使用。",
+    "caution": "外汤轮流休息。纹身许可来自外汤协会说明，旅馆内汤适用自身政策。",
+    "sources": [
+      {
+        "label": "城崎官方交通",
+        "url": "https://kinosaki-spa.gr.jp/access/"
+      },
+      {
+        "label": "外汤票价及纹身规则",
+        "url": "https://kinosaki-spa.gr.jp/faq/"
+      },
+      {
+        "label": "外汤营业信息",
+        "url": "https://kinosaki-spa.gr.jp/about/spa/"
+      }
+    ]
+  },
+  "nyuto": {
+    "quality": "各宿自有源泉 · 有硫磺泉、含铁泉等",
+    "access": "田泽湖站 · 乳头线巴士到休暇村约 45 分",
+    "origin": "田沢湖駅",
+    "destination": "休暇村 乳頭温泉郷",
+    "budget": "建议 1 晚 · 住客汤巡帖 ¥2,500",
+    "spring": "妙乃汤有金汤与银汤两种源泉。乳头温泉乡几家宿的源泉不同，日归可逐馆查，不应套用同一个 pH。",
+    "route": "从田泽湖站乘羽后交通乳头线，休暇村约 45 分。要去鹤之汤或其他支路旅馆，先问各宿最近站点和接送条件。",
+    "bath": "想比较泉质可看妙乃汤；想住在主路巴士站附近可查休暇村。汤巡巴士和浴场开放时间分别查。",
+    "stay": "妙乃汤官网说明汤巡帖 ¥2,500，仅售给乳头温泉乡住宿客。只日归时按单馆收费算。",
+    "caution": "冬季有积雪，部分旅馆和浴场季节性休业。把最晚入馆时间与到站接驳一起核对。",
+    "sources": [
+      {
+        "label": "休暇村官方路线",
+        "url": "https://www.qkamura.or.jp/sp/nyuto/access/index.asp?sp=0"
+      },
+      {
+        "label": "妙乃汤路线和汤巡帖",
+        "url": "https://taenoyu.com/access/"
+      }
+    ]
+  },
+  "jozankei": {
+    "access": "札幌站 · 直行巴士约 60 分",
+    "origin": "札幌駅",
+    "destination": "定山渓温泉",
+    "budget": "日归或住 1 晚 · 鹿之汤早浴成人 ¥1,000",
+    "tattoo": "鹿之汤日归明确谢绝纹身",
+    "tattooDetail": "鹿之汤官网的日归规定拒绝带纹身入浴。定山溪其他温浴设施需分别确认。",
+    "route": "札幌站乘「かっぱライナー」到定山溪。巴士官网提前至乘车日前一天 17:00 接受预订，当前网上预付和现场票价不同。",
+    "bath": "鹿之汤有日归早浴；湯の花定山溪殿可作另一个日归候选。按设施清扫日和收客时段选择。",
+    "caution": "鹿之汤早浴与白天时段的票价不同，周一、周四的白天受付还可能因清扫推后。",
+    "sources": [
+      {
+        "label": "定山溪直行巴士",
+        "url": "https://www.jotetsu.co.jp/bus/kappa_liner/"
+      },
+      {
+        "label": "鹿之汤价格和纹身政策",
+        "url": "https://shikanoyu.co.jp/shikanoyu/spa/day"
+      },
+      {
+        "label": "观光协会湯の花资料",
+        "url": "https://jozankei.jp/oneday/yunohana-jozankei-den/"
+      }
+    ]
+  },
+  "okuhida": {
+    "access": "JR 高山站 · 乘浓飞巴士到平汤",
+    "origin": "高山駅",
+    "destination": "平湯バスターミナル",
+    "budget": "半日或住 1 晚 · ひらゆの森成人日归 ¥700",
+    "spring": "平汤的「ひらゆの森」公开两处源泉：白浊的「ひらゆの森の湯」和透明的「水石の湯」，设施称源泉约 67 ℃，用于放流式浴槽。",
+    "bath": "ひらゆの森可以日归也可住店，成人日归 ¥700。若要去福地或新穗高，先据具体浴场重查巴士班次。",
+    "stay": "想和上高地或高山联程，优先看平汤巴士总站附近房源；新穗高景点另按计划决定是否住当地。",
+    "caution": "一张平汤日归票不覆盖整片温泉乡。山区线路受雪、道路施工或季节班表影响。",
+    "sources": [
+      {
+        "label": "奥飞驒温泉乡官方交通与公告",
+        "url": "https://okuhida.or.jp/"
+      },
+      {
+        "label": "ひらゆの森温泉与日归票价",
+        "url": "https://www.hirayunomori.co.jp/onsen/"
+      }
+    ]
+  },
+  "kirishima": {
+    "access": "雾岛神宫站 · 到丸尾巴士约 30 分",
+    "origin": "霧島神宮駅",
+    "destination": "丸尾 バス停 鹿児島県",
+    "budget": "丸尾可住 1 晚 · 各温泉乡按设施报价",
+    "route": "从 JR 雾岛神宫站乘巴士约 30 分在丸尾下车，适用于丸尾段。若住宿在妙见、安乐或日当山，需换用酒店最近站并重新查班次。",
+    "bath": "丸尾可搭配丸尾瀑布，沿丸尾周边旅馆名录查日归。想去老式岩风吕时核对具体设施是否对外开放。",
+    "stay": "依住宿位置选择线路，酒店的「霧島」地址可能在多个片区，若没有车应优先看接驳。",
+    "caution": "报告里的雾岛是多温泉乡合并项。丸尾的巴士时间与泉质不能套给其他片区。",
+    "sources": [
+      {
+        "label": "鹿儿岛县丸尾旅游交通",
+        "url": "https://www.kagoshima-kankou.com/guide/10092"
+      }
+    ]
+  },
+  "yufuin": {
+    "access": "JR 由布院站 · 温泉街至金鳞湖步行",
+    "origin": "由布院駅",
+    "destination": "金鱗湖",
+    "budget": "半日或住 1 晚 · 含餐和客房浴按方案报价",
+    "bath": "金鳞湖畔的下ん湯是混浴共同浴场，偏简朴。更在意隐私可看旅馆的包场汤池或客房温泉。",
+    "stay": "喜欢湖边晨景可住温泉街。比价时分清「露天风吕付き」与明确写有「温泉」的浴槽。",
+    "caution": "金鳞湖步道可以看到下ん湯附近，介意开放式浴场时不要按普通男女分浴预期前往。",
+    "sources": [
+      {
+        "label": "大分县共同浴场说明",
+        "url": "https://www.visit-oita.jp/spots/detail/4353"
+      }
+    ]
+  },
+  "zao": {
+    "access": "山形站 · 藏王温泉方向路巴，按日期查",
+    "origin": "山形駅",
+    "destination": "蔵王温泉バスターミナル",
+    "budget": "日归或住 1 晚 · 三处共同浴场成人各 ¥300",
+    "bath": "上汤、下汤、川原汤都是小型共同浴场；想找有更多休息设施的日归浴场，可查源七露天之汤。",
+    "stay": "冬季滑雪或看树冰可住在温泉街，先对照旅馆、巴士总站与缆车站的坡道和步行距离。",
+    "caution": "看树冰成行取决于缆车和天气条件；共同浴场设施简单，备毛巾并核对付款方式。",
+    "sources": [
+      {
+        "label": "藏王温泉公式浴场票价",
+        "url": "https://zaomountainresort.com/about/"
+      },
+      {
+        "label": "山形县季节旅行指南",
+        "url": "https://yamagatakanko.com/attractions/detail_2766.html"
+      }
+    ]
+  },
+  "atami": {
+    "access": "JR 热海站 · 各浴场走路或换市内巴士",
+    "origin": "熱海駅",
+    "destination": "熱海温泉",
+    "budget": "半日到 1 晚 · 按日期查日归与含餐价",
+    "bath": "可通过热海温泉旅馆组合查海景露天、包汤及有源泉放流的设施。大汤间歇泉是温泉史迹，可一起参观。",
+    "stay": "想步行逛海滨可选海边一带；带行李住坡上的旅馆先查接驳条件。",
+    "caution": "旧攻略里的日航亭大汤已于 2023 年停业，安排日归请选择仍在营业的温浴设施。",
+    "sources": [
+      {
+        "label": "热海旅馆组合浴场指南",
+        "url": "https://www.atamispa.com/attractive/"
+      },
+      {
+        "label": "日航亭大汤停业记录",
+        "url": "https://onsen.surugabank.co.jp/higashiizu/2390.html"
+      }
+    ]
+  },
+  "ibusuki": {
+    "access": "JR 指宿站 · 到砂乐步行约 20 分",
+    "origin": "指宿駅",
+    "destination": "砂むし会館 砂楽",
+    "budget": "半日或住 1 晚 · 砂浴与普通浴分项计费",
+    "route": "从 JR 指宿站出发，可步行约 20 分到砂乐；行李多或炎热天气可在站前另找短程交通。",
+    "bath": "第一次可选砂乐会馆体验砂浴，结束后可使用馆内浴场。到达前对照当天是否开放及受付时间。",
+    "stay": "秀水园等海滨旅馆可用来比较含餐住宿与砂乐步行距离。",
+    "caution": "砂乐官方说明不接受预约，平日中午有受付暂停时段。体验区禁止带手机拍摄，需留影可查馆方摄影服务。",
+    "sources": [
+      {
+        "label": "指宿市砂乐交通和收费",
+        "url": "https://ibusuki.or.jp/spa/sunamushi/post-38/"
+      },
+      {
+        "label": "砂乐营业与 FAQ",
+        "url": "https://www.ibusuki-saraku.jp/ja/faq"
+      }
+    ]
+  },
+  "tsukioka": {
+    "access": "丰荣站或新发田站 · 查当日接驳方案",
+    "origin": "豊栄駅",
+    "destination": "月岡温泉",
+    "budget": "半日或住 1 晚 · 日归与一泊二食分开查",
+    "bath": "可先看温泉街公共足汤和「源泉之杜」周围，再按观光案内选择可日归的设施。",
+    "stay": "想享受温泉街上的酒藏、点心和晚餐，可以选步行可到街中心的旅馆。",
+    "caution": "足汤与全身浴属于不同设施。准备日归时核实接待时间，尤其避免把饮泉点当作入浴处。",
+    "sources": [
+      {
+        "label": "新潟县温泉地官方指南",
+        "url": "https://niigata-kankou.or.jp/spot/detail_11319.html"
+      }
+    ]
+  },
+  "静岡県/梅ヶ島温泉": {
+    "quality": "碱性单纯硫磺泉（梅ヶ岛温泉）",
+    "access": "JR 静冈站 · 巴士约 1 小时 45 分",
+    "origin": "静岡駅",
+    "destination": "梅ヶ島温泉 静岡市葵区",
+    "budget": "半日或住一晚 · 附近黄金之汤成人 ¥700",
+    "spring": "静冈市观光资料介绍梅ヶ岛温泉的硫磺香与 pH 9.6。环境省资料将「金の湯」列为单纯硫磺温泉，附近「梅ヶ島新田」另有不同泉质。",
+    "route": "从 JR 静冈站 9 号站台乘梅ヶ岛温泉方向巴士，到「梅ヶ島温泉入口」可步行到湯の島馆。去黄金之汤需在「新田温泉 黄金の湯」站提前下车。",
+    "bath": "温泉街可查湯元屋的日归源泉放流浴。邻近新田的「黄金の湯」是静冈市营日归设施，成人 ¥700。",
+    "stay": "想住温泉街可查看湯の島馆的两餐计划；夜间巴士有限，入住前核对到站时刻与晚餐时间。",
+    "caution": "「金の湯」是温泉街的源泉名。「黄金の湯」是邻近新田的公共浴场，别按同一口泉和同一车站规划。",
+    "sources": [
+      {
+        "label": "静冈市温泉地指南",
+        "url": "https://www.visit-shizuoka.com/feature/detail_15.html"
+      },
+      {
+        "label": "环境省源泉资料",
+        "url": "https://www.env.go.jp/nature/onsen/area/ume.pdf#page=7"
+      },
+      {
+        "label": "湯の島馆交通",
+        "url": "https://yunoshimakan.com/access.html"
+      },
+      {
+        "label": "黄金之汤市营票价",
+        "url": "https://www.city.shizuoka.lg.jp/shisetsu/s0001027.html"
+      },
+      {
+        "label": "湯元屋日归",
+        "url": "https://umegashima-yumotoya.com/onsen.php"
+      }
+    ]
+  },
+  "宮城県/鳴子温泉郷": {
+    "quality": "多种泉质 · 滝之汤为酸性含硫泉",
+    "access": "鸣子温泉站 · 到滝之汤步行约 5 分",
+    "origin": "鳴子温泉駅",
+    "destination": "滝の湯 鳴子温泉",
+    "budget": "半日或住 1 晚 · 滝之汤成人 ¥300",
+    "route": "到 JR 鸣子温泉站后，步行约 5 分去滝之汤。若住宿在东鸣子、川渡或鬼首，目的地应另按当地车站或巴士停靠点查。",
+    "bath": "滝之汤适合短泡，入口券机售票。宫城县观光资料记录其源泉为酸性、含明矾等成分的含硫泉。",
+    "stay": "想比较多个源泉，住鸣子站附近便于步行，去不同温泉地前核对旅馆非住客开放时间。",
+    "caution": "滝之汤没有自家停车场，驾车使用温泉街公共停车设施。",
+    "sources": [
+      {
+        "label": "大崎市滝之汤与现行票价",
+        "url": "https://www.city.osaki.miyagi.jp/kanko/atatamaru/1/5543.html"
+      },
+      {
+        "label": "宫城县滝之汤泉质与交通",
+        "url": "https://www.miyagi-kankou.or.jp/theme/detail.php?id=20630"
+      }
+    ]
+  },
+  "長野県/野沢温泉": {
+    "quality": "各外汤引不同源泉，按浴池标识查看",
+    "access": "饭山站 · 直达巴士约 25 分",
+    "origin": "飯山駅",
+    "destination": "野沢温泉 中央ターミナル",
+    "budget": "半日或住 1 晚 · 共同外汤按当地规定捐款",
+    "route": "在北陆新干线饭山站换野泽温泉直达巴士。不要因站名相近改在「戸狩野沢温泉駅」下车，官方说明那里没有到温泉村的公共交通。",
+    "bath": "先从大汤或麻釜之汤中选一处，外汤由当地湯仲間维护，观光协会请来客在賽钱箱投入协力金。",
+    "stay": "想把外汤和冬季滑雪放在同一次旅行，可查中央总站与缆车之间的旅馆是否送行李。",
+    "caution": "共同浴场不是有完整服务的游客设施，先看门口公告，备好毛巾并遵守当地洗浴方式。",
+    "sources": [
+      {
+        "label": "野泽温泉观光交通",
+        "url": "https://nozawakanko.jp/access/"
+      },
+      {
+        "label": "野泽温泉外汤官方指南",
+        "url": "https://nozawakanko.jp/hotspring/"
+      }
+    ]
+  },
+  "長野県/上諏訪温泉": {
+    "access": "上诹访站 · 到片仓馆步行约 8 分",
+    "origin": "上諏訪駅",
+    "destination": "片倉館 諏訪市",
+    "budget": "半日或住 1 晚 · 片仓馆成人 ¥850",
+    "bath": "片仓馆「千人风吕」是诹访湖畔的大型浴场，成人 ¥850。时间少也可看湖畔足汤。",
+    "stay": "住湖边便于散步。需要房内温泉时按房型描述确认。",
+    "caution": "片仓馆主浴池较深，浴池与有料休息室分开，看好当天休馆与截止入场时间。",
+    "sources": [
+      {
+        "label": "诹访市片仓馆票价与设施",
+        "url": "https://www.suwakanko.jp/story/%E4%B8%8A%E8%AB%8F%E8%A8%AA%E6%B8%A9%E6%B3%89/"
+      },
+      {
+        "label": "片仓馆日归与步行时间",
+        "url": "https://japan-onsenguide.com/facility/kamisuwa-katakurakan/"
+      }
+    ]
+  },
+  "長野県/白骨温泉": {
+    "quality": "公共露天浴场为弱酸性乳白色温泉",
+    "access": "松本站至新岛岛约 30 分 · 山间巴士约 60 分",
+    "origin": "松本駅",
+    "destination": "白骨温泉 公共野天風呂",
+    "budget": "日归或住 1 晚 · 公共露天浴场成人 ¥700",
+    "route": "松本搭上高地线到新岛岛，随后按当地时刻表在「さわんど」方向换乘白骨温泉巴士。换乘和候车时间另算。",
+    "season": "公共露天浴场适合暖季行程，正式开闭期及道路状态以松本市公告为准。",
+    "bath": "白骨公共野天风吕适合日归，成人 ¥700。想住宿可查白骨各旅馆，部分接驳需提前预约。",
+    "caution": "山间巴士与浴场营业都可能随季节调整，先查同一天的去返班次再定日归。",
+    "sources": [
+      {
+        "label": "松本市公共露天浴场官方指南",
+        "url": "https://visitmatsumoto.com/spot/detail_1050.html"
+      }
+    ]
+  },
+  "大分県/長湯温泉": {
+    "quality": "代表有天然炭酸泉（ラムネ温泉馆）",
+    "access": "丰后竹田站 · 巴士约 40 分",
+    "origin": "豊後竹田駅",
+    "destination": "ラムネ温泉館 長湯温泉",
+    "budget": "半日或住 1 晚 · 温泉馆成人 ¥800 / 家族汤 ¥3,000 每小时",
+    "spring": "ラムネ温泉馆列出的浴槽温度约为露天 32 ℃、内湯 42 ℃，这些是该馆使用说明，与源泉档案中的测量口径不同。",
+    "bath": "ラムネ温泉馆可日归，大浴场成人 ¥800，家族风吕 ¥3,000 每小时。家族风吕也有两个温度的汤池。",
+    "stay": "若想慢泡和逛长汤街，可选竹田市直入町的旅馆，和大众浴场的票价分开计算。",
+    "caution": "其他目录仍可能显示旧价；这里使用温泉馆官网公告。长汤巴士站下车后还要留步行时间。",
+    "sources": [
+      {
+        "label": "ラムネ温泉馆设施与现行收费",
+        "url": "https://lamune-onsen.co.jp/"
+      },
+      {
+        "label": "九州温泉道交通",
+        "url": "https://www.88onsen.com/spot/detail/hid/43"
+      }
+    ]
+  },
+  "群馬県/万座温泉": {
+    "quality": "万座王子的一处代表源泉为酸性含硫磺硫酸盐泉",
+    "access": "先按入住设施查轻井泽或万座鹿泽口接驳",
+    "destination": "万座プリンスホテル",
+    "budget": "建议住 1 晚 · 日归及包场费用按方案查",
+    "spring": "万座王子酒店资料列出使用的酸性含硫磺硫酸盐泉，pH 约 2.5。应按浴场标示比较其他源泉。",
+    "season": "夏季可安排高原避暑，雪季查道路、酒店接驳和雪场当季营业。",
+    "bath": "万座王子提供日归浴和另约的包场浴槽，部分露天浴池为男女共用。",
+    "stay": "万座王子与万座高原酒店可比较含餐和住宿客互泡安排，挑不同馆时先看巴士落点。",
+    "caution": "男女共用露天浴池按酒店规则使用专用毛巾或浴衣，包场收费之外是否还需日归入场费要一起核对。",
+    "sources": [
+      {
+        "label": "万座王子酒店温泉指南",
+        "url": "https://www.princehotels.co.jp/manza/plan/onsen/"
+      },
+      {
+        "label": "万座王子酒店当季公告",
+        "url": "https://www.princehotels.co.jp/manza/"
+      }
+    ]
+  },
+  "青森県/八甲田温泉・酸ヶ湯温泉": {
+    "quality": "酸汤温泉以强酸性泉闻名 · 合并范围内分源泉看",
+    "access": "青森站 · 到酸汤旅馆巴士约 1 小时",
+    "origin": "青森駅",
+    "destination": "酸ヶ湯温泉旅館",
+    "budget": "半日或住 1 晚 · 酸汤日归按现行公告",
+    "route": "青森站向十和田湖方向巴士可到「酸ヶ湯温泉前」，约 1 小时。去八甲田温泉的其他设施应使用各自站点和班次。",
+    "season": "暖季可搭配八甲田徒步。冬季以酸汤周边雪景为主，走山路前核对道路和巴士季节计划。",
+    "bath": "酸汤温泉旅馆有桧木千人风吕，按馆方当日的混浴、专用时段和汤浴衣说明安排。",
+    "stay": "要住酸汤可直接对比旅馆部和汤治住宿条件，先核对餐食和客房设备。",
+    "caution": "旅馆公告从 2026 年 12 月起调整日归规则，旧文章上的营业时间与费率可能已变。",
+    "sources": [
+      {
+        "label": "青森官方酸汤温泉资料",
+        "url": "https://aomori-tourism.com/spot/detail_16.html"
+      },
+      {
+        "label": "酸汤酒店日归更新",
+        "url": "https://sukayu.jp/information1/page/2/"
+      }
+    ]
+  },
+  "神奈川県/湯河原温泉": {
+    "quality": "こごめ之汤为弱氯化物泉",
+    "access": "JR 汤河原站 · 巴士约 9–10 分",
+    "origin": "湯河原駅",
+    "destination": "こごめの湯",
+    "budget": "日归或住 1 晚 · こごめ之汤成人日间 ¥1,100",
+    "tattoo": "こごめ之汤官方资料注明谢绝纹身",
+    "tattooDetail": "汤河原町的公示资料注明こごめ之汤谢绝纹身入浴。其他旅馆不适用这一家设施的规则。",
+    "route": "JR 汤河原站换乘奥汤河原方向巴士，可在「藤木橋」下车步行约 1 分钟。观光协会另给出「公園入口」步行约 3 分钟的路线。",
+    "bath": "町营こごめ之汤分男、女浴场，均有露天。成人日间费用 ¥1,100。",
+    "stay": "想兼顾散步和晚餐可查汤河原町宫上一带住宿。再根据在谷地哪一侧选公交站。",
+    "caution": "周一及节日后的休馆安排要以馆方公告为准。",
+    "sources": [
+      {
+        "label": "观光协会日归票价及泉质",
+        "url": "https://www.yugawara.or.jp/sightseeing/372/"
+      },
+      {
+        "label": "浴场官方到达方式",
+        "url": "https://kogomenoyu.com/access/"
+      },
+      {
+        "label": "汤河原町浴场入浴规定",
+        "url": "https://www.town.yugawara.kanagawa.jp/uploaded/attachment/17421.pdf#page=3"
+      }
+    ]
+  },
+  "群馬県/伊香保温泉": {
+    "access": "JR 涩川站 · 查伊香保温泉方向巴士",
+    "origin": "渋川駅",
+    "destination": "伊香保温泉 石段の湯",
+    "budget": "日归或住 1 晚 · 石段之汤游客成人 ¥800",
+    "bath": "石段之汤位于温泉街石阶旁。游客成人 ¥800，与当地居民或优惠资格价格不同。",
+    "stay": "想多逛石段街，可先看巴士下车点和旅馆高差。拖箱子时适合优先询问行李寄存和接送。",
+    "caution": "石段之汤入口的 500 日元为符合当地资格的价格，外来游客按一般成人价。",
+    "sources": [
+      {
+        "label": "涩川市石段之汤票价与时间",
+        "url": "https://www.city.shibukawa.lg.jp/kankou-site/kankou/000357/000361/p003077.html"
+      }
+    ]
+  },
+  "島根県/玉造温泉": {
+    "access": "玉造温泉站 · 巴士约 5 分到姬神广场",
+    "origin": "玉造温泉駅",
+    "destination": "玉造温泉ゆーゆ",
+    "budget": "半日或住 1 晚 · ゆ〜ゆ成人日归 ¥600",
+    "route": "从 JR 玉造温泉站转一畑巴士到「姫神広場」，下车即可到温泉街中段的ゆ〜ゆ；步行入住时按实际旅馆位置规划。",
+    "bath": "可先到ゆ〜ゆ体验公共温泉，包含露天浴池，毛巾需另备或购买。",
+    "stay": "若与松江或出云安排联程，可比较入住温泉街一晚或当日折返两种成本。",
+    "caution": "旅游页列有部分日期的早浴安排，普通日期按日归开放表，避免按节日时段到场。",
+    "sources": [
+      {
+        "label": "岛根县ゆ〜ゆ官方交通和票价",
+        "url": "https://www.kankou-shimane.com/destination/20447"
+      }
+    ]
+  },
+  "富山県/宇奈月温泉": {
+    "access": "宇奈月温泉站 · 到总汤约 3 分钟步行",
+    "origin": "宇奈月温泉駅",
+    "destination": "湯めどころ宇奈月",
+    "budget": "半日或住 1 晚 · 总汤高中生及以上 ¥510",
+    "route": "到北陆新干线黑部宇奈月温泉站后，可由相邻新黑部站换富山地方铁道抵达温泉街的宇奈月温泉站。总汤就在后者步行范围。",
+    "bath": "湯めどころ宇奈月兼有公共温泉和游客咨询点，适合刚到或候车时短泡。",
+    "season": "春秋可按黑部峡谷列车开放计划组合，冬季查宇奈月雪上花火及交通当季公告。",
+    "stay": "想搭峡谷列车早班车，可优先比较温泉街中靠近两座宇奈月车站的旅馆。",
+    "caution": "新干线「黑部宇奈月温泉站」和温泉街「宇奈月温泉站」并非同站。",
+    "sources": [
+      {
+        "label": "宇奈月总汤官方票价",
+        "url": "https://www.kurobe-unazuki.jp/tourism/895/"
+      },
+      {
+        "label": "富山县宇奈月旅行指南",
+        "url": "https://www.info-toyama.com/stories/unadukionsen"
+      }
+    ]
+  },
+  "佐賀県/嬉野温泉": {
+    "access": "嬉野温泉站 · 到西博尔德之汤车程约 5 分",
+    "origin": "嬉野温泉駅",
+    "destination": "シーボルトの湯 嬉野市",
+    "budget": "半日或住 1 晚 · 大浴场与包汤分开计费",
+    "bath": "市营西博尔德之汤有公共浴场及包场浴池，沿嬉野川散步可顺路到达。票价及包场使用条件查市政府公告。",
+    "stay": "住在老街与嬉野川附近能步行逛汤屋，若早班新干线离开先问旅馆送站时段。",
+    "caution": "车站与温泉街之间留出接驳时间。市政府有停车和活动日临时营业规则。",
+    "sources": [
+      {
+        "label": "嬉野市西博尔德之汤",
+        "url": "https://www.city.ureshino.lg.jp/kanko/siebold.html"
+      }
+    ]
+  },
+  "鳥取県/皆生温泉": {
+    "access": "米子站 · 按浴场查巴士，部分设施不在温泉街中心",
+    "origin": "米子駅",
+    "destination": "皆生温泉 米子市",
+    "budget": "日归或住 1 晚 · Ocean 日归价查馆方公告",
+    "bath": "日归温泉 Ocean 有露天浴场与预约型家庭浴池。也可从米子市观光协会的立寄名单查旅馆浴场。",
+    "stay": "想在海边散步，住宿应挑海岸附近。日归 Ocean 位于米子市新开，路线按实地地址查询。",
+    "caution": "有日归资格的旅馆可能因满房或休馆停止接待；家庭浴池按房间时间和人数计费。",
+    "sources": [
+      {
+        "label": "米子观光协会日归设施名单",
+        "url": "https://www.yonago-navi.jp/purpose/sightseeing/day-onsen/"
+      },
+      {
+        "label": "Ocean 现行费率与预约",
+        "url": "https://www.ocean-g.com/price.html"
+      }
+    ]
+  },
+  "青森県/奥入瀬渓流温泉・十和田湖畔温泉": {
+    "quality": "烧山与十和田湖畔分属不同温泉区",
+    "access": "八户站到十和田湖休屋约 2 小时 20 分（营运日）",
+    "origin": "八戸駅",
+    "destination": "十和田湖 休屋",
+    "budget": "两区同游可安排 1–2 晚 · 分区查一泊二食",
+    "spring": "烧山地区部分设施使用猿仓附近引汤。十和田湖休屋一带的旅馆须另看湖畔源泉和浴场说明。",
+    "route": "在运营日期从八户站西口搭预约制相关巴士可到十和田湖休屋；烧山应选奥入濑溪流馆附近站点。冬季两地之间另查是否运行十和田湖接驳巴士。",
+    "season": "想同游可查暖季湖畔观光与溪流步道开放。冬季路线和班次减少，先确认跨区交通后订房。",
+    "bath": "想靠近溪流选择烧山的浴场或旅馆；想以湖畔步道为主则查休屋地区日归和住宿。",
+    "stay": "十和田湖畔レークサイドホテル是休屋住宿候选，奥入濑溪流酒店属于另一片区，两边报价和接驳分别比较。",
+    "caution": "报告的组合名不能当作地图上的单一站点。订房前确认目的地是「焼山」还是「十和田湖休屋」。",
+    "sources": [
+      {
+        "label": "青森县休屋住宿与八户交通",
+        "url": "https://aomori-tourism.com/spot/detail_9316.html"
+      },
+      {
+        "label": "冬季十和田湖接驳",
+        "url": "https://aomori-tourism.com/access/detail_8962.html"
+      },
+      {
+        "label": "十和田市烧山引汤说明",
+        "url": "https://www.city.towada.lg.jp/kanko/spot/2026-12-oirasekeiryu-onsen.html"
+      }
+    ]
+  },
+  "北海道/阿寒湖温泉": {
+    "access": "JR 釧路站 · 阿寒巴士约 2 小时到湖畔",
+    "origin": "釧路駅",
+    "destination": "阿寒湖温泉 バスセンター",
+    "budget": "建议 1 晚 · 鶴雅成人日归 ¥2,500",
+    "route": "从 JR 釧路站前乘阿寒巴士到阿寒湖畔，再步行前往预订旅馆。长距离往返前先查末班。",
+    "bath": "あかん遊久の里 鶴雅提供日归温泉方案，可看屋顶展望浴场和一楼庭园露天浴场的男女切换安排。",
+    "stay": "湖区两小时车程适合留一晚。比较湖景房和含餐方案时，同时查该房型可使用的浴场。",
+    "caution": "鶴雅日归的最晚收客早于浴场结束，节假日可能停办，详情查设施当天公告。",
+    "sources": [
+      {
+        "label": "鶴雅日归温泉官方价格",
+        "url": "https://www.tsuruga.com/dayplan/"
+      },
+      {
+        "label": "阿寒湖交通参考",
+        "url": "https://rurubu.jp/andmore/spot/80000870"
+      }
+    ]
+  },
+  "北海道/支笏湖温泉": {
+    "quality": "休暇村用泉为弱碱性泉",
+    "access": "JR 千岁站 · 巴士约 45 分到支笏湖",
+    "origin": "千歳駅",
+    "destination": "休暇村支笏湖",
+    "budget": "半日或住 1 晚 · 休暇村成人日归 ¥800",
+    "route": "JR 千岁站搭北海道中央巴士到终点支笏湖。到休暇村的短段送迎需提前预约，再查季节班次。",
+    "bath": "休暇村支笏湖接受日归，成人 ¥800。馆方公告周末和节日可能提早截止受付。",
+    "stay": "如果安排清晨湖畔活动，可查休暇村或温泉街的含晚餐房。",
+    "caution": "不同旅游目录上有旧价，此处按休暇村官网。日归住宿动线和餐厅服务也应分别核对。",
+    "sources": [
+      {
+        "label": "休暇村日归与票价",
+        "url": "https://www.qkamura.or.jp/shikotsu/hotspring/"
+      },
+      {
+        "label": "休暇村公共交通",
+        "url": "https://www.qkamura.or.jp/sp/shikotsu/access/index.asp"
+      },
+      {
+        "label": "千岁市休暇村泉质",
+        "url": "https://www.welcome-to-chitose.jp/archives/stay/1770.html"
+      }
+    ]
+  },
+  "北海道/ぬかびら源泉郷": {
+    "access": "JR 带广站 · 51 路巴士约 1 小时 40 分",
+    "origin": "帯広駅",
+    "destination": "ぬかびら源泉郷",
+    "budget": "日归或住 1 晚 · 中村屋成人日归 ¥800",
+    "route": "带广站搭十胜巴士 51 系统往ぬかびら方向。按旅馆位置选站点；也可比较三国峠方向的高速巴士。",
+    "bath": "中村屋公开成人日归 ¥800，可查其他设施如湯元馆的日归开放。",
+    "stay": "连泡多家浴场可住源泉乡一晚，先看住店晚餐安排和返程巴士。",
+    "caution": "中村屋上午和下午分别营业，中午关闭。混杂时可能限制浴场停留或停止日归接待。",
+    "sources": [
+      {
+        "label": "中村屋官方票价",
+        "url": "https://nukabira-nakamuraya.com/ryoukinn-nyuuyoku.html"
+      },
+      {
+        "label": "十胜巴士路线",
+        "url": "https://www.tokachibus.jp/buspack2022/pdf/pack-spa0701-2.pdf"
+      },
+      {
+        "label": "湯元馆各交通路线",
+        "url": "https://www.nukabira-yumotokan.jp/"
+      }
+    ]
+  },
+  "北海道/美瑛白金温泉": {
+    "quality": "白金之汤有含铁成分的氯化物泉",
+    "access": "JR 美瑛站 · 白金温泉方向巴士约 35 分",
+    "origin": "美瑛駅",
+    "destination": "美瑛白金温泉",
+    "budget": "半日或住 1 晚 · 美瑛白金之汤成人日归 ¥600",
+    "spring": "美瑛白金之汤的设施资料描述泉水会因铁成分氧化呈淡褐色。美瑛观光协会将当地不同住宿浴场分别介绍。",
+    "route": "在 JR 美瑛站换白金温泉方向巴士，目标是白金温泉站点。若同游青池，返程班次要同时核对。",
+    "bath": "美瑛白金之汤可日归，成人 ¥600。十胜岳山景路线可顺路看白须瀑布，再按浴场时间安排。",
+    "stay": "可查森之雫 RIN 或碧之美 ゆゆ的房型，若依赖旅馆免费送迎，应先确认可订班次。",
+    "caution": "美瑛白金之汤 12 月至 3 月的平日开场晚于其他日期，先核对官网。",
+    "sources": [
+      {
+        "label": "日本温泉协会白金交通",
+        "url": "https://www.spa.or.jp/search_p/detail_p/?F_ID=12000"
+      },
+      {
+        "label": "美瑛白金之汤票价与泉质",
+        "url": "https://shiroganenoyu.amebaownd.com/pages/4465375/static"
+      },
+      {
+        "label": "美瑛町温泉观光资料",
+        "url": "https://www.biei-hokkaido.jp/ja/hot-spring"
+      },
+      {
+        "label": "JR 北海道白金住宿及接驳资料",
+        "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20251113_KO_winter_hurano_biei.pdf#page=2"
+      }
+    ]
+  }
+}

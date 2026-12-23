@@ -1,0 +1,2022 @@
+{
+  "北海道/旭岳温泉・天人峡温泉": [
+    {
+      "name": "旭岳温泉",
+      "locality": "上川郡東川町",
+      "id": "M-1",
+      "spring": "仰岳荘泉源",
+      "temperature": 52.9,
+      "ph": 5.8
+    }
+  ],
+  "北海道/朝里川温泉": [
+    {
+      "name": "朝里川",
+      "locality": "小樽市",
+      "id": "SAP411-018",
+      "spring": "宏楽園",
+      "temperature": 12.6,
+      "ph": 7.5
+    }
+  ],
+  "北海道/網走湖畔温泉郷": [
+    {
+      "name": "網走湖畔",
+      "locality": "網走市",
+      "id": "9.B.1",
+      "spring": "レインボー老人ホーム",
+      "temperature": 25.2,
+      "ph": 8.9
+    }
+  ],
+  "北海道/温根湯温泉": [
+    {
+      "name": "温根湯温泉",
+      "locality": "常呂郡留辺蘂町",
+      "id": "7.B.1",
+      "spring": "いずほ観光1号",
+      "temperature": 44.4,
+      "ph": 9.1
+    }
+  ],
+  "北海道/カルルス温泉": [
+    {
+      "name": "カルルス",
+      "locality": "登別市",
+      "id": "SAP451-025",
+      "spring": "Ｎ６３?ＮＢ?３",
+      "temperature": 80.0,
+      "ph": 8.1
+    }
+  ],
+  "北海道/川湯温泉（北海道）": [
+    {
+      "name": "川湯温泉",
+      "locality": "川上郡弟子屈町",
+      "id": "3.A.2",
+      "spring": "第1ホテル橋下流10m",
+      "temperature": 38.2,
+      "ph": 1.7
+    }
+  ],
+  "北海道/北湯沢温泉": [
+    {
+      "name": "北湯沢",
+      "locality": "有珠郡大滝村",
+      "id": "SAP022",
+      "spring": "横山温泉Ａ",
+      "temperature": 86.6,
+      "ph": 8.1
+    }
+  ],
+  "北海道/屈斜路温泉": [
+    {
+      "name": "屈斜路",
+      "locality": "川上郡弟子屈町",
+      "id": "3",
+      "spring": "高橋宅源泉",
+      "temperature": 99.0,
+      "ph": 9.3
+    }
+  ],
+  "北海道/定山渓温泉": [
+    {
+      "name": "定山渓",
+      "locality": "札幌市",
+      "id": "SAP010",
+      "spring": "ときわ旅館",
+      "temperature": 83.8,
+      "ph": 6.7
+    }
+  ],
+  "北海道/白老・虎杖浜温泉": [
+    {
+      "name": "白老",
+      "locality": "白老郡白老町",
+      "id": "SAP452-010",
+      "spring": "湯口智秀",
+      "temperature": 55.4,
+      "ph": 9.0
+    },
+    {
+      "name": "虎杖浜",
+      "locality": "白老郡白老町",
+      "id": "SAP461-007",
+      "spring": "白老町長",
+      "temperature": 48.0,
+      "ph": 8.7
+    }
+  ],
+  "北海道/層雲峡温泉": [
+    {
+      "name": "層雲峡温泉",
+      "locality": "上川郡上川町",
+      "id": "3.C.10",
+      "spring": "層雲閣グランドホテル宝の湯",
+      "temperature": 89.3,
+      "ph": 7.3
+    }
+  ],
+  "北海道/十勝川温泉": [
+    {
+      "name": "十勝川温泉",
+      "locality": "河東郡音更町",
+      "id": "6.B.10",
+      "spring": "音更観月ホテル",
+      "temperature": 42.7,
+      "ph": 8.0
+    }
+  ],
+  "北海道/十勝岳温泉": [
+    {
+      "name": "十勝岳温泉",
+      "locality": "空知郡上富良野町",
+      "id": "1.C.1",
+      "spring": "凌雲閣上流50m右岸",
+      "temperature": 25.0,
+      "ph": 2.8
+    }
+  ],
+  "北海道/ニセコ温泉郷": [
+    {
+      "name": "ニセコ",
+      "locality": "虻田郡ニセコ町",
+      "id": "SAP427-030",
+      "spring": "興和不動産",
+      "temperature": 44.2,
+      "ph": 7.1
+    }
+  ],
+  "北海道/登別温泉": [
+    {
+      "name": "登別",
+      "locality": "登別市",
+      "id": "SAP026",
+      "spring": "登別温泉２４号",
+      "temperature": 98.4,
+      "ph": 2.2
+    }
+  ],
+  "北海道/湯の川温泉（北海道）": [
+    {
+      "name": "湯の川",
+      "locality": "函館市",
+      "id": "SAP486-016",
+      "spring": "湯の川Ｄ号井",
+      "temperature": 66.3,
+      "ph": 6.7
+    }
+  ],
+  "青森県/浅虫温泉": [
+    {
+      "name": "浅虫",
+      "locality": "青森市浅虫螢谷",
+      "id": "AOM123",
+      "spring": "４号泉",
+      "temperature": 76.2,
+      "ph": 8.4
+    }
+  ],
+  "青森県/大鰐温泉": [
+    {
+      "name": "大鰐",
+      "locality": "南津軽郡大鰐町",
+      "id": "AOM243",
+      "spring": "青柳温泉３号泉",
+      "temperature": 78.0,
+      "ph": 6.8
+    }
+  ],
+  "青森県/下風呂・薬研温泉": [
+    {
+      "name": "下風呂",
+      "locality": "下北郡風間浦村",
+      "id": "AOM003",
+      "spring": "新湯",
+      "temperature": 94.5,
+      "ph": 6.6
+    },
+    {
+      "name": "薬研",
+      "locality": "下北郡大畑町大",
+      "id": "AOM005",
+      "spring": "ニュー薬研",
+      "temperature": 55.7,
+      "ph": 8.1
+    }
+  ],
+  "青森県/八甲田温泉・酸ヶ湯温泉": [
+    {
+      "name": "八甲田",
+      "locality": "青森市駒込字深",
+      "id": "AOM145",
+      "spring": "八甲田六号泉",
+      "temperature": 64.4,
+      "ph": 7.1
+    }
+  ],
+  "岩手県/八幡平温泉郷": [
+    {
+      "name": "八幡平",
+      "locality": "岩手郡松尾村寄",
+      "id": "AKI027",
+      "spring": "八龍の湯",
+      "temperature": 92.4,
+      "ph": 7.6
+    }
+  ],
+  "岩手県/花巻温泉郷": [
+    {
+      "name": "花巻",
+      "locality": "花巻市（台国有",
+      "id": "AKI060",
+      "spring": "鬼ケ沢第２号泉",
+      "temperature": 98.0,
+      "ph": 8.3
+    }
+  ],
+  "宮城県/青根温泉": [
+    {
+      "name": "青根",
+      "locality": "柴田郡川崎町",
+      "id": "AKI474",
+      "spring": "花房の湯",
+      "temperature": 72.0,
+      "ph": 7.0
+    }
+  ],
+  "宮城県/鎌先温泉・小原温泉": [
+    {
+      "name": "鎌先",
+      "locality": "白石市福岡蔵本",
+      "id": "AKI479",
+      "spring": "天国の湯",
+      "temperature": 40.0,
+      "ph": 7.1
+    },
+    {
+      "name": "小原",
+      "locality": "白石市小原",
+      "id": "NII025",
+      "spring": "上の湯",
+      "temperature": 66.2,
+      "ph": 8.2
+    }
+  ],
+  "宮城県/作並温泉": [
+    {
+      "name": "作並",
+      "locality": "仙台市青葉区作",
+      "id": "AKI454",
+      "spring": "鶴の湯（３号）",
+      "temperature": 68.0,
+      "ph": 8.1
+    }
+  ],
+  "宮城県/遠刈田温泉": [
+    {
+      "name": "遠刈田",
+      "locality": "刈田郡蔵王町",
+      "id": "AKI477",
+      "spring": "新３号",
+      "temperature": 67.0,
+      "ph": 6.8
+    }
+  ],
+  "宮城県/鳴子温泉郷": [
+    {
+      "name": "鳴子",
+      "locality": "玉造郡鳴子町湯",
+      "id": "AKI436",
+      "spring": "鳴子分院１号",
+      "temperature": 98.5,
+      "ph": 8.2
+    }
+  ],
+  "宮城県/松島温泉": [
+    {
+      "name": "松島",
+      "locality": "宮城郡松島町磯",
+      "id": "AKI405",
+      "spring": "一位の湯",
+      "temperature": 24.0
+    }
+  ],
+  "秋田県/湯瀬温泉・大湯温泉": [
+    {
+      "name": "湯瀬",
+      "locality": "鹿角市八幡平字",
+      "id": "AOM617",
+      "spring": "鶴の湯",
+      "temperature": 63.2,
+      "ph": 9.2
+    }
+  ],
+  "山形県/赤湯温泉": [
+    {
+      "name": "赤湯",
+      "locality": "南陽市赤湯森一",
+      "id": "AKI605",
+      "spring": "森の山",
+      "temperature": 63.2,
+      "ph": 7.6
+    }
+  ],
+  "山形県/小野川温泉": [
+    {
+      "name": "小野川",
+      "locality": "米沢市小野川町",
+      "id": "NII125",
+      "spring": "協組３号",
+      "temperature": 76.9,
+      "ph": 6.8
+    }
+  ],
+  "山形県/銀山温泉": [
+    {
+      "name": "銀山",
+      "locality": "尾花沢市銀山新",
+      "id": "AKI540",
+      "spring": "共同組合３号泉",
+      "temperature": 62.4,
+      "ph": 7.5
+    }
+  ],
+  "山形県/蔵王温泉": [
+    {
+      "name": "蔵王",
+      "locality": "山形市蔵王温泉",
+      "id": "AKI594",
+      "spring": "上の川",
+      "temperature": 64.6,
+      "ph": 1.3
+    }
+  ],
+  "山形県/白布温泉": [
+    {
+      "name": "白布",
+      "locality": "米沢市関湯ノ入",
+      "id": "NII128",
+      "spring": "白布源泉",
+      "temperature": 59.4,
+      "ph": 6.8
+    }
+  ],
+  "山形県/瀬見温泉・赤倉温泉": [
+    {
+      "name": "瀬見",
+      "locality": "最上郡最上町大",
+      "id": "AKI508",
+      "spring": "町営５号",
+      "temperature": 69.0,
+      "ph": 7.6
+    },
+    {
+      "name": "赤倉",
+      "locality": "最上郡最上町富",
+      "id": "AKI503",
+      "spring": "赤倉ホテル３号泉",
+      "temperature": 73.5,
+      "ph": 8.6
+    }
+  ],
+  "山形県/天童温泉": [
+    {
+      "name": "天童",
+      "locality": "天童市山元，貫",
+      "id": "AKI563",
+      "spring": "協組８号泉",
+      "temperature": 70.1,
+      "ph": 8.4
+    }
+  ],
+  "山形県/肘折温泉": [
+    {
+      "name": "肘折",
+      "locality": "最上郡大蔵村今",
+      "id": "AKI535",
+      "spring": "組合泉２号",
+      "temperature": 83.8,
+      "ph": 6.9
+    }
+  ],
+  "山形県/湯田川温泉": [
+    {
+      "name": "湯田川",
+      "locality": "鶴岡市湯田川",
+      "id": "AKI662",
+      "spring": "１号",
+      "temperature": 43.4,
+      "ph": 8.6
+    }
+  ],
+  "山形県/湯野浜温泉": [
+    {
+      "name": "湯野浜",
+      "locality": "鶴岡市湯野浜字",
+      "id": "AKI664",
+      "spring": "宝湯１号",
+      "temperature": 63.0,
+      "ph": 8.4
+    }
+  ],
+  "福島県/熱塩温泉": [
+    {
+      "name": "熱塩",
+      "locality": "耶麻郡熱塩加納",
+      "id": "NII188",
+      "spring": "新泉源",
+      "temperature": 63.4,
+      "ph": 6.4
+    }
+  ],
+  "福島県/飯坂温泉": [
+    {
+      "name": "飯坂",
+      "locality": "福島市飯坂町",
+      "id": "NII151",
+      "spring": "村島病院(20)",
+      "temperature": 72.0,
+      "ph": 8.1
+    }
+  ],
+  "福島県/猪苗代温泉": [
+    {
+      "name": "猪苗代",
+      "locality": "耶麻郡猪苗代町",
+      "id": "NII177",
+      "spring": "ホテルリステル猪苗代",
+      "temperature": 25.0,
+      "ph": 8.8
+    }
+  ],
+  "福島県/高湯温泉": [
+    {
+      "name": "高湯",
+      "locality": "福島市町庭坂",
+      "id": "NII155",
+      "spring": "滝の湯",
+      "temperature": 49.5,
+      "ph": 2.9
+    }
+  ],
+  "福島県/土湯温泉": [
+    {
+      "name": "土湯",
+      "locality": "福島市土湯温泉",
+      "id": "NII159",
+      "spring": "第１号",
+      "temperature": 95.2,
+      "ph": 8.9
+    }
+  ],
+  "福島県/羽鳥湖温泉": [
+    {
+      "name": "羽鳥湖",
+      "locality": "岩瀬郡天栄村",
+      "id": "NII235",
+      "spring": "羽鳥湖温泉",
+      "temperature": 41.3
+    }
+  ],
+  "福島県/磐梯熱海温泉": [
+    {
+      "name": "磐梯熱海",
+      "locality": "郡山市熱海町",
+      "id": "NII175",
+      "spring": "郡山市営４号",
+      "temperature": 50.1,
+      "ph": 9.0
+    }
+  ],
+  "群馬県/伊香保温泉": [
+    {
+      "name": "伊香保温泉",
+      "locality": "渋川市",
+      "id": "GNM_080",
+      "spring": "総合湯",
+      "temperature": 45.7,
+      "ph": 6.3
+    }
+  ],
+  "群馬県/磯部温泉": [
+    {
+      "name": "磯部温泉",
+      "locality": "安中市",
+      "id": "GNM_002",
+      "spring": "R11号泉",
+      "temperature": 23.5,
+      "ph": 7.2
+    }
+  ],
+  "群馬県/老神温泉": [
+    {
+      "name": "老神",
+      "locality": "利根郡利根村",
+      "id": "NII559",
+      "spring": "７号泉",
+      "temperature": 59.5,
+      "ph": 8.4
+    }
+  ],
+  "群馬県/片品温泉郷": [
+    {
+      "name": "片品",
+      "locality": "利根郡片品村",
+      "id": "NII554",
+      "spring": "萩乃湯（土出温泉）",
+      "temperature": 52.3,
+      "ph": 9.2
+    }
+  ],
+  "群馬県/川原湯温泉": [
+    {
+      "name": "川原湯",
+      "locality": "吾妻郡長野原町",
+      "id": "NII592",
+      "spring": "県有泉",
+      "temperature": 72.0,
+      "ph": 7.9
+    }
+  ],
+  "群馬県/草津温泉": [
+    {
+      "name": "草津",
+      "locality": "吾妻郡草津町",
+      "id": "NII600",
+      "spring": "万代鉱",
+      "temperature": 95.0,
+      "ph": 2.0
+    }
+  ],
+  "群馬県/四万温泉": [
+    {
+      "name": "四万",
+      "locality": "吾妻郡中之条町",
+      "id": "NII587",
+      "spring": "滝の湯（新湯地区）",
+      "temperature": 83.0,
+      "ph": 6.8
+    }
+  ],
+  "群馬県/尻焼温泉": [
+    {
+      "name": "尻焼",
+      "locality": "吾妻郡六合村",
+      "id": "NII595",
+      "spring": "関晴館別館の湯",
+      "temperature": 55.0,
+      "ph": 7.8
+    }
+  ],
+  "群馬県/藤岡温泉": [
+    {
+      "name": "藤岡温泉",
+      "locality": "藤岡市",
+      "id": "GNM_025",
+      "spring": "あずさの湯",
+      "ph": 9.8
+    }
+  ],
+  "群馬県/万座温泉": [
+    {
+      "name": "万座",
+      "locality": "吾妻郡嬬恋村",
+      "id": "NII601",
+      "spring": "鈴湯",
+      "temperature": 95.0,
+      "ph": 2.0
+    }
+  ],
+  "群馬県/薬師温泉": [
+    {
+      "name": "薬師温泉",
+      "locality": "吾妻町",
+      "id": "GNM_034",
+      "ph": 6.8
+    }
+  ],
+  "埼玉県/柴原温泉": [
+    {
+      "name": "柴原温泉",
+      "locality": "荒川村",
+      "id": "STM_011",
+      "temperature": 8.3,
+      "ph": 9.0
+    }
+  ],
+  "埼玉県/和銅鉱泉": [
+    {
+      "name": "和銅鉱泉",
+      "locality": "秩父市",
+      "id": "STM_010",
+      "temperature": 10.5,
+      "ph": 7.7
+    }
+  ],
+  "千葉県/鴨川温泉": [
+    {
+      "name": "鴨川温泉",
+      "locality": "鴨川市",
+      "id": "CHB_025",
+      "spring": "ユニバースホテル",
+      "temperature": 18.0,
+      "ph": 8.1
+    }
+  ],
+  "神奈川県/中川温泉": [
+    {
+      "name": "中川温泉",
+      "locality": "山北町",
+      "id": "KNG_027",
+      "spring": "丹沢観音温泉",
+      "temperature": 38.0,
+      "ph": 10.5
+    }
+  ],
+  "神奈川県/七沢温泉": [
+    {
+      "name": "七沢温泉",
+      "locality": "厚木市",
+      "id": "KNG_001",
+      "temperature": 20.9,
+      "ph": 9.2
+    }
+  ],
+  "神奈川県/湯河原温泉": [
+    {
+      "name": "湯河原温泉",
+      "locality": "湯河原町",
+      "id": "KNG_044",
+      "spring": "天野屋発電所",
+      "temperature": 82.7,
+      "ph": 8.4
+    }
+  ],
+  "新潟県/岩室温泉": [
+    {
+      "name": "岩室鉱泉",
+      "locality": "西蒲原郡岩室村",
+      "id": "NII701",
+      "temperature": 19.0,
+      "ph": 7.2
+    }
+  ],
+  "新潟県/大湯温泉": [
+    {
+      "name": "大湯",
+      "locality": "北魚沼郡湯之谷",
+      "id": "NII745",
+      "spring": "大湯３号",
+      "temperature": 31.8,
+      "ph": 8.6
+    }
+  ],
+  "新潟県/貝掛温泉": [
+    {
+      "name": "貝掛",
+      "locality": "南魚沼郡湯沢町",
+      "id": "NII774",
+      "temperature": 37.0,
+      "ph": 6.8
+    }
+  ],
+  "新潟県/咲花温泉": [
+    {
+      "name": "咲花",
+      "locality": "五泉市佐取",
+      "id": "NII670",
+      "spring": "咲花温泉六号井",
+      "temperature": 53.9,
+      "ph": 7.9
+    }
+  ],
+  "新潟県/瀬波温泉": [
+    {
+      "name": "瀬波",
+      "locality": "村上市瀬波温泉",
+      "id": "AKI702",
+      "spring": "龍泉閣１号",
+      "temperature": 100.0,
+      "ph": 8.6
+    }
+  ],
+  "新潟県/月岡温泉": [
+    {
+      "name": "月岡",
+      "locality": "北蒲原郡豊浦町",
+      "id": "NII663",
+      "spring": "月岡５号",
+      "temperature": 49.3,
+      "ph": 7.4
+    }
+  ],
+  "新潟県/栃尾又温泉": [
+    {
+      "name": "栃尾又",
+      "locality": "北魚沼郡湯之谷",
+      "id": "NII746",
+      "temperature": 37.0,
+      "ph": 8.5
+    }
+  ],
+  "新潟県/松之山温泉": [
+    {
+      "name": "松之山",
+      "locality": "東頚城郡松之山",
+      "id": "NII801",
+      "spring": "町営２号",
+      "temperature": 92.4,
+      "ph": 7.6
+    }
+  ],
+  "新潟県/六日町温泉": [
+    {
+      "name": "六日町",
+      "locality": "南魚沼郡六日町",
+      "id": "NII758",
+      "spring": "７号井",
+      "temperature": 58.0,
+      "ph": 7.8
+    }
+  ],
+  "新潟県/弥彦温泉": [
+    {
+      "name": "弥彦",
+      "locality": "西蒲原郡弥彦村",
+      "id": "NII703",
+      "spring": "観音寺温泉",
+      "temperature": 25.5,
+      "ph": 6.7
+    }
+  ],
+  "山梨県/石和温泉": [
+    {
+      "name": "石和温泉",
+      "locality": "笛吹市",
+      "id": "YMN_010",
+      "spring": "石和温泉管理事務所給湯口",
+      "temperature": 47.2,
+      "ph": 9.1
+    }
+  ],
+  "山梨県/下部温泉": [
+    {
+      "name": "下部温泉",
+      "locality": "身延町",
+      "id": "YMN_095",
+      "spring": "共同泉",
+      "temperature": 31.6,
+      "ph": 8.52
+    }
+  ],
+  "山梨県/積翠寺温泉": [
+    {
+      "name": "積翠寺温泉",
+      "locality": "甲府市",
+      "id": "YMN_117",
+      "spring": "古湯坊",
+      "temperature": 12.0,
+      "ph": 3.7
+    }
+  ],
+  "山梨県/真木温泉": [
+    {
+      "name": "真木温泉",
+      "locality": "大月市",
+      "id": "YMN_164",
+      "temperature": 15.1,
+      "ph": 10.3
+    }
+  ],
+  "山梨県/湯村温泉（山梨）": [
+    {
+      "name": "湯村温泉",
+      "locality": "甲府市",
+      "id": "YMN_197",
+      "spring": "グリーンイン千島",
+      "temperature": 46.0,
+      "ph": 8.2
+    }
+  ],
+  "長野県/浅間温泉": [
+    {
+      "name": "浅間温泉",
+      "locality": "松本市",
+      "id": "717",
+      "spring": "浅間温泉事業協同組合",
+      "temperature": 50.8,
+      "ph": 8.4
+    }
+  ],
+  "長野県/美ヶ原温泉": [
+    {
+      "name": "美ヶ原温泉",
+      "locality": "松本市",
+      "id": "NGN_053",
+      "spring": "御母家温泉第3源泉",
+      "temperature": 42.9,
+      "ph": 8.6
+    }
+  ],
+  "長野県/大町温泉郷": [
+    {
+      "name": "大町温泉",
+      "locality": "大町市",
+      "id": "258",
+      "spring": "長野県公営企業管理者",
+      "temperature": 61.8,
+      "ph": 7.7
+    }
+  ],
+  "長野県/奥蓼科温泉": [
+    {
+      "name": "奥蓼科温泉",
+      "locality": "茅野市",
+      "id": "NGN_092",
+      "spring": "明治湯",
+      "temperature": 24.2,
+      "ph": 4.0
+    }
+  ],
+  "長野県/鹿教湯温泉": [
+    {
+      "name": "鹿教湯温泉",
+      "locality": "丸子町",
+      "id": "NGN_172",
+      "spring": "会社",
+      "temperature": 57.6,
+      "ph": 7.9
+    }
+  ],
+  "長野県/上高地温泉": [
+    {
+      "name": "上高地温泉",
+      "locality": "南安曇郡安曇村",
+      "id": "YKC-40",
+      "spring": "清水屋",
+      "temperature": 46.0,
+      "ph": 7.2
+    }
+  ],
+  "長野県/上諏訪温泉": [
+    {
+      "name": "上諏訪温泉",
+      "locality": "諏訪市",
+      "id": "NGN_001",
+      "spring": "小松計",
+      "temperature": 54.4,
+      "ph": 7.8
+    }
+  ],
+  "長野県/下諏訪温泉": [
+    {
+      "name": "下諏訪温泉",
+      "locality": "下諏訪町",
+      "id": "NGN_019",
+      "spring": "かめやホテル",
+      "temperature": 46.8,
+      "ph": 7.9
+    }
+  ],
+  "長野県/白樺湖温泉": [
+    {
+      "name": "白樺湖",
+      "locality": "茅野市",
+      "id": "NGN_110",
+      "spring": "ビーナス温泉",
+      "temperature": 61.6,
+      "ph": 6.6
+    }
+  ],
+  "長野県/白骨温泉": [
+    {
+      "name": "白骨温泉",
+      "locality": "南安曇郡安曇村",
+      "id": "2",
+      "spring": "柳屋",
+      "temperature": 49.0,
+      "ph": 7.8
+    }
+  ],
+  "長野県/蓼科温泉": [
+    {
+      "name": "蓼科温泉",
+      "locality": "茅野市",
+      "id": "NGN_088",
+      "spring": "栂の湯",
+      "temperature": 32.0,
+      "ph": 4.0
+    }
+  ],
+  "長野県/戸狩温泉": [
+    {
+      "name": "戸狩",
+      "locality": "下高井郡山ノ内",
+      "id": "NII859",
+      "spring": "戸狩第４ボーリング",
+      "temperature": 48.5
+    }
+  ],
+  "長野県/野沢温泉": [
+    {
+      "name": "野沢",
+      "locality": "下高井郡野沢温",
+      "id": "NII855",
+      "spring": "下釜",
+      "temperature": 89.2,
+      "ph": 9.2
+    }
+  ],
+  "長野県/昼神温泉": [
+    {
+      "name": "昼神温泉",
+      "locality": "下伊那郡阿智村",
+      "id": "457",
+      "temperature": 32.1,
+      "ph": 9.78
+    }
+  ],
+  "長野県/別所温泉": [
+    {
+      "name": "別所温泉",
+      "locality": "上田市",
+      "id": "NGN_120",
+      "spring": "1号泉",
+      "temperature": 40.7,
+      "ph": 8.7
+    }
+  ],
+  "茨城県/磯原温泉": [
+    {
+      "name": "磯原鉱泉",
+      "locality": "北茨城市",
+      "id": "NII405",
+      "spring": "山海館",
+      "temperature": 18.5,
+      "ph": 7.8
+    }
+  ],
+  "茨城県/五浦温泉": [
+    {
+      "name": "五浦",
+      "locality": "北茨城市",
+      "id": "NII402",
+      "spring": "五浦元湯ボーリング２",
+      "temperature": 63.1,
+      "ph": 8.0
+    }
+  ],
+  "茨城県/筑波温泉": [
+    {
+      "name": "筑波温泉",
+      "locality": "つくば市",
+      "id": "IBR_009",
+      "spring": "筑波温泉ホテル",
+      "temperature": 37.0,
+      "ph": 9.1
+    }
+  ],
+  "栃木県/板室温泉": [
+    {
+      "name": "板室",
+      "locality": "黒磯市板室",
+      "id": "NII464",
+      "spring": "板室温泉17号",
+      "temperature": 49.7,
+      "ph": 8.9
+    }
+  ],
+  "栃木県/大田原温泉": [
+    {
+      "name": "大田原",
+      "locality": "大田原市",
+      "id": "NII509",
+      "temperature": 47.6,
+      "ph": 8.9
+    }
+  ],
+  "栃木県/川治温泉": [
+    {
+      "name": "川治",
+      "locality": "塩谷郡藤原町",
+      "id": "NII482",
+      "spring": "川治３",
+      "temperature": 45.5,
+      "ph": 7.8
+    }
+  ],
+  "栃木県/川俣温泉": [
+    {
+      "name": "川俣",
+      "locality": "塩谷郡栗山村",
+      "id": "NII486",
+      "spring": "ホテル川俣",
+      "temperature": 96.5,
+      "ph": 8.5
+    }
+  ],
+  "栃木県/喜連川温泉": [
+    {
+      "name": "喜連川",
+      "locality": "塩谷郡喜連川町",
+      "id": "NII511",
+      "spring": "喜３",
+      "temperature": 45.8,
+      "ph": 7.6
+    }
+  ],
+  "栃木県/鬼怒川温泉": [
+    {
+      "name": "鬼怒川",
+      "locality": "塩谷郡藤原町",
+      "id": "NII483",
+      "spring": "大滝の湯",
+      "temperature": 54.0,
+      "ph": 8.9
+    }
+  ],
+  "栃木県/日光温泉": [
+    {
+      "name": "日光",
+      "locality": "日光市",
+      "id": "NII497",
+      "spring": "日光七里",
+      "temperature": 38.3,
+      "ph": 10.4
+    }
+  ],
+  "栃木県/日光湯元温泉": [
+    {
+      "name": "日光湯元",
+      "locality": "日光市",
+      "id": "NII495",
+      "spring": "日18",
+      "temperature": 77.0,
+      "ph": 6.8
+    }
+  ],
+  "栃木県/湯西川温泉": [
+    {
+      "name": "湯西川",
+      "locality": "塩谷郡栗山村",
+      "id": "NII485",
+      "spring": "元湯本館",
+      "temperature": 49.9,
+      "ph": 7.8
+    }
+  ],
+  "岐阜県/恵那峡温泉": [
+    {
+      "name": "恵那峡温泉",
+      "locality": "恵那市",
+      "id": "169",
+      "spring": "恵那峡泉源",
+      "temperature": 14.1,
+      "ph": 5.9
+    }
+  ],
+  "岐阜県/下呂温泉": [
+    {
+      "name": "下呂温泉",
+      "locality": "下呂市",
+      "id": "1",
+      "spring": "共有2号泉",
+      "temperature": 83.6,
+      "ph": 9.0
+    }
+  ],
+  "岐阜県/濁河温泉": [
+    {
+      "name": "濁河温泉",
+      "locality": "下呂市",
+      "id": "146",
+      "spring": "嶽の湯D",
+      "temperature": 54.0,
+      "ph": 6.6
+    }
+  ],
+  "岐阜県/飛騨高山温泉": [
+    {
+      "name": "飛騨高山鉱泉",
+      "locality": "高山市",
+      "id": "41",
+      "temperature": 21.0,
+      "ph": 6.4
+    }
+  ],
+  "静岡県/網代温泉": [
+    {
+      "name": "網代温泉",
+      "locality": "熱海市",
+      "id": "SZK_097",
+      "spring": "大縄温泉",
+      "temperature": 59.0,
+      "ph": 8.2
+    }
+  ],
+  "静岡県/熱川温泉": [
+    {
+      "name": "熱川温泉",
+      "locality": "東伊豆町",
+      "id": "SZK_303",
+      "spring": "大田湯",
+      "temperature": 100.0,
+      "ph": 8.3
+    }
+  ],
+  "静岡県/熱海温泉": [
+    {
+      "name": "熱海温泉",
+      "locality": "熱海市",
+      "id": "SZK_001",
+      "spring": "真の湯古屋旅館",
+      "temperature": 85.2,
+      "ph": 8.6
+    }
+  ],
+  "静岡県/天城湯ヶ島温泉郷": [
+    {
+      "name": "天城湯ヶ島温泉",
+      "locality": "伊豆市",
+      "id": "SZK_124",
+      "spring": "千松閣 千松の湯",
+      "temperature": 46.5,
+      "ph": 7.8
+    }
+  ],
+  "静岡県/伊東温泉・宇佐美温泉": [
+    {
+      "name": "伊東温泉",
+      "locality": "伊東市",
+      "id": "SZK_053",
+      "spring": "岡の共同湯",
+      "temperature": 49.5,
+      "ph": 7.3
+    },
+    {
+      "name": "宇佐美温泉",
+      "locality": "伊東市",
+      "id": "SZK_052",
+      "spring": "黒川義男",
+      "temperature": 52.5,
+      "ph": 8.4
+    }
+  ],
+  "静岡県/稲取温泉": [
+    {
+      "name": "稲取温泉",
+      "locality": "東伊豆町",
+      "id": "SZK_281",
+      "spring": "川口源泉",
+      "temperature": 46.5,
+      "ph": 8.5
+    }
+  ],
+  "静岡県/梅ヶ島温泉": [
+    {
+      "name": "梅ヶ島温泉",
+      "locality": "静岡市葵区",
+      "id": "SZK_363",
+      "spring": "金の湯",
+      "temperature": 41.0,
+      "ph": 9.4
+    }
+  ],
+  "静岡県/片瀬温泉・白田温泉": [
+    {
+      "name": "片瀬温泉",
+      "locality": "東伊豆町",
+      "id": "SZK_290",
+      "spring": "滝の湯",
+      "temperature": 83.0,
+      "ph": 7.3
+    },
+    {
+      "name": "白田温泉",
+      "locality": "東伊豆町",
+      "id": "SZK_298",
+      "spring": "秋山初蔵",
+      "temperature": 56.0,
+      "ph": 8.2
+    }
+  ],
+  "静岡県/舘山寺温泉": [
+    {
+      "name": "舘山寺温泉",
+      "locality": "浜松市",
+      "id": "837",
+      "temperature": 14.5,
+      "ph": 6.4
+    }
+  ],
+  "静岡県/雲見温泉": [
+    {
+      "name": "雲見温泉",
+      "locality": "松崎町",
+      "id": "SZK_221",
+      "spring": "赤湯温泉",
+      "temperature": 42.0,
+      "ph": 7.6
+    }
+  ],
+  "静岡県/下賀茂温泉": [
+    {
+      "name": "下賀茂温泉",
+      "locality": "南伊豆町",
+      "id": "SZK_257",
+      "spring": "正湯",
+      "temperature": 49.1,
+      "ph": 7.9
+    }
+  ],
+  "静岡県/下田温泉": [
+    {
+      "name": "下田温泉",
+      "locality": "下田市",
+      "id": "SZK_356",
+      "spring": "赤間温泉",
+      "temperature": 26.5,
+      "ph": 7.8
+    }
+  ],
+  "静岡県/修善寺温泉": [
+    {
+      "name": "修善寺温泉",
+      "locality": "伊豆市",
+      "id": "SZK_139",
+      "spring": "統一第2号泉",
+      "temperature": 69.5,
+      "ph": 8.4
+    }
+  ],
+  "静岡県/寸又峡温泉": [
+    {
+      "name": "寸又峡温泉",
+      "locality": "本川根町",
+      "id": "SZK_375",
+      "spring": "2号･3号混合",
+      "temperature": 42.8,
+      "ph": 9.0
+    }
+  ],
+  "静岡県/土肥温泉": [
+    {
+      "name": "土肥温泉",
+      "locality": "土肥町",
+      "id": "SZK_168",
+      "spring": "三脈源泉",
+      "temperature": 49.6,
+      "ph": 7.4
+    }
+  ],
+  "静岡県/堂ヶ島温泉": [
+    {
+      "name": "堂ヶ島温泉",
+      "locality": "西伊豆町",
+      "id": "SZK_344",
+      "spring": "堂ヶ島ホテル1号泉",
+      "temperature": 42.0,
+      "ph": 8.6
+    }
+  ],
+  "愛知県/犬山温泉": [
+    {
+      "name": "犬山温泉",
+      "locality": "犬山市",
+      "id": "29",
+      "spring": "第1号泉",
+      "temperature": 15.5,
+      "ph": 6.2
+    }
+  ],
+  "愛知県/猿投温泉": [
+    {
+      "name": "猿投温泉",
+      "locality": "豊田市",
+      "id": "22",
+      "temperature": 21.6,
+      "ph": 9.7
+    }
+  ],
+  "愛知県/湯谷温泉": [
+    {
+      "name": "湯谷温泉",
+      "locality": "南設楽郡鳳来町",
+      "id": "35",
+      "spring": "鳳海第1号泉",
+      "temperature": 19.1,
+      "ph": 7.5
+    }
+  ],
+  "三重県/長島温泉": [
+    {
+      "name": "長島温泉",
+      "locality": "桑名市",
+      "id": "MIE_027",
+      "spring": "R2",
+      "temperature": 56.2,
+      "ph": 8.3
+    }
+  ],
+  "三重県/湯の山温泉": [
+    {
+      "name": "湯の山温泉",
+      "locality": "菰野町",
+      "id": "MIE_048",
+      "spring": "新？の湯",
+      "temperature": 28.0,
+      "ph": 8.9
+    }
+  ],
+  "富山県/宇奈月温泉": [
+    {
+      "name": "宇奈月温泉",
+      "locality": "下新川郡宇奈月町",
+      "id": "APC-24",
+      "temperature": 28.0,
+      "ph": 7.3
+    }
+  ],
+  "富山県/金太郎温泉": [
+    {
+      "name": "金太郎温泉",
+      "locality": "魚津市",
+      "id": "76",
+      "temperature": 53.5,
+      "ph": 6.8
+    }
+  ],
+  "富山県/庄川温泉郷": [
+    {
+      "name": "庄川温泉",
+      "locality": "砺波市",
+      "id": "66",
+      "spring": "庄川峡温泉予定源泉",
+      "temperature": 11.8,
+      "ph": 5.8
+    }
+  ],
+  "石川県/加賀温泉郷": [
+    {
+      "name": "加賀温泉",
+      "locality": "加賀市",
+      "id": "138",
+      "temperature": 34.0,
+      "ph": 7.7
+    }
+  ],
+  "石川県/白峰温泉": [
+    {
+      "name": "白峰温泉",
+      "locality": "石川郡白峰村",
+      "id": "41",
+      "spring": "白峰1号",
+      "temperature": 32.3,
+      "ph": 7.35
+    }
+  ],
+  "石川県/辰口温泉": [
+    {
+      "name": "辰口温泉",
+      "locality": "能美郡辰口町",
+      "id": "2",
+      "spring": "辰口1号源泉",
+      "temperature": 25.5,
+      "ph": 7.3
+    }
+  ],
+  "石川県/湯涌温泉": [
+    {
+      "name": "湯涌温泉",
+      "locality": "金沢市",
+      "id": "1",
+      "spring": "湯涌温泉1号泉",
+      "temperature": 32.5,
+      "ph": 7.6
+    }
+  ],
+  "石川県/和倉温泉": [
+    {
+      "name": "和倉温泉",
+      "locality": "七尾市",
+      "id": "10",
+      "spring": "和倉温泉6号源泉",
+      "temperature": 89.5,
+      "ph": 7.8
+    }
+  ],
+  "石川県/輪島温泉郷": [
+    {
+      "name": "輪島温泉",
+      "locality": "輪島市",
+      "id": "24",
+      "spring": "輪島1号",
+      "temperature": 29.8,
+      "ph": 8.05
+    }
+  ],
+  "福井県/越前温泉": [
+    {
+      "name": "越前温泉",
+      "locality": "丹生郡越前町",
+      "id": "32",
+      "temperature": 38.4,
+      "ph": 8.6
+    }
+  ],
+  "京都府/嵐山温泉": [
+    {
+      "name": "嵐山鉱泉",
+      "locality": "京都市西京区",
+      "id": "KYT_038",
+      "spring": "嵐山温泉",
+      "temperature": 18.5,
+      "ph": 7.2
+    }
+  ],
+  "京都府/大原温泉": [
+    {
+      "name": "大原温泉",
+      "locality": "京都市左京区",
+      "id": "KYT_061",
+      "temperature": 27.9,
+      "ph": 8.15
+    }
+  ],
+  "京都府/木津温泉": [
+    {
+      "name": "木津温泉",
+      "locality": "網野町",
+      "id": "KYT_010",
+      "spring": "新源泉",
+      "temperature": 40.2,
+      "ph": 8.47
+    }
+  ],
+  "京都府/丹後温泉": [
+    {
+      "name": "丹後温泉",
+      "locality": "丹後町",
+      "id": "KYT_017",
+      "temperature": 40.9,
+      "ph": 8.08
+    }
+  ],
+  "京都府/湯の花温泉": [
+    {
+      "name": "湯の花鉱泉",
+      "locality": "亀岡市",
+      "id": "KYT_035",
+      "spring": "茶屋源泉",
+      "temperature": 15.5,
+      "ph": 6.9
+    }
+  ],
+  "京都府/るり渓温泉": [
+    {
+      "name": "るり渓鉱泉",
+      "locality": "園部町",
+      "id": "KYT_033",
+      "spring": "るり渓シャレー温泉第1源泉",
+      "temperature": 13.3,
+      "ph": 7.4
+    }
+  ],
+  "大阪府/犬鳴山温泉": [
+    {
+      "name": "犬鳴山温泉",
+      "locality": "泉佐野市",
+      "id": "OSK_034",
+      "temperature": 14.0,
+      "ph": 8.5
+    }
+  ],
+  "大阪府/伏尾温泉": [
+    {
+      "name": "伏尾温泉",
+      "locality": "池田市",
+      "id": "OSK_011",
+      "spring": "No 2",
+      "temperature": 24.2,
+      "ph": 8.4
+    }
+  ],
+  "兵庫県/有馬温泉": [
+    {
+      "name": "有馬温泉",
+      "locality": "神戸市北区",
+      "id": "HYG_013",
+      "spring": "炭酸温泉",
+      "temperature": 16.5,
+      "ph": 4.8
+    }
+  ],
+  "兵庫県/城崎温泉": [
+    {
+      "name": "城崎温泉",
+      "locality": "豊岡市",
+      "id": "HYG_063",
+      "spring": "B-3号泉",
+      "temperature": 67.0,
+      "ph": 7.2
+    }
+  ],
+  "兵庫県/塩田温泉": [
+    {
+      "name": "塩田温泉",
+      "locality": "夢前町",
+      "id": "HYG_076",
+      "temperature": 16.0,
+      "ph": 6.6
+    }
+  ],
+  "兵庫県/宝塚・武田尾温泉": [
+    {
+      "name": "宝塚温泉",
+      "locality": "宝塚市",
+      "id": "HYG_045",
+      "temperature": 21.0,
+      "ph": 6.5
+    },
+    {
+      "name": "武田尾温泉",
+      "locality": "西宮市",
+      "id": "HYG_120",
+      "temperature": 26.6
+    }
+  ],
+  "兵庫県/ハチ北温泉": [
+    {
+      "name": "ハチ北温泉",
+      "locality": "香美町",
+      "id": "HYG_131",
+      "temperature": 26.9,
+      "ph": 8.98
+    }
+  ],
+  "兵庫県/湯村温泉（兵庫）": [
+    {
+      "name": "湯村温泉",
+      "locality": "温泉町",
+      "id": "HYG_091",
+      "spring": "荒湯",
+      "temperature": 95.3,
+      "ph": 8.3
+    }
+  ],
+  "奈良県/十津川温泉": [
+    {
+      "name": "十津川温泉",
+      "locality": "十津川村",
+      "id": "NRA_007",
+      "spring": "下湯",
+      "temperature": 54.0,
+      "ph": 7.3
+    }
+  ],
+  "和歌山県/勝浦・串本・すさみの温泉": [
+    {
+      "name": "勝浦温泉",
+      "locality": "那智勝浦町",
+      "id": "WKY_066",
+      "spring": "渚湯第二号泉",
+      "temperature": 43.0,
+      "ph": 8.5
+    }
+  ],
+  "和歌山県/川湯温泉（和歌山）": [
+    {
+      "name": "川湯温泉",
+      "locality": "田辺市",
+      "id": "WKY_095",
+      "spring": "かめの湯",
+      "temperature": 53.0,
+      "ph": 7.2
+    }
+  ],
+  "和歌山県/白浜温泉": [
+    {
+      "name": "白浜温泉",
+      "locality": "白浜町",
+      "id": "WKY_014",
+      "spring": "御幸二号",
+      "temperature": 88.0,
+      "ph": 8.3
+    }
+  ],
+  "和歌山県/湯の峰温泉": [
+    {
+      "name": "湯の峰温泉",
+      "locality": "田辺市",
+      "id": "WKY_096",
+      "spring": "姫の湯",
+      "temperature": 90.0,
+      "ph": 7.8
+    }
+  ],
+  "島根県/玉造温泉": [
+    {
+      "name": "玉造温泉",
+      "locality": "松江市",
+      "id": "SMN_053",
+      "spring": "玉造保性館",
+      "temperature": 58.5,
+      "ph": 7.85
+    }
+  ],
+  "島根県/松江しんじ湖温泉": [
+    {
+      "name": "松江しんじ湖温泉",
+      "locality": "松江市",
+      "id": "SMN_120",
+      "temperature": 76.5
+    }
+  ],
+  "島根県/温泉津温泉": [
+    {
+      "name": "温泉津温泉",
+      "locality": "大田市",
+      "id": "SMN_038",
+      "temperature": 34.1,
+      "ph": 6.3
+    }
+  ],
+  "岡山県/奥津温泉": [
+    {
+      "name": "奥津温泉",
+      "locality": "奥津町",
+      "id": "OKY_026",
+      "spring": "酒屋の湯",
+      "temperature": 32.4,
+      "ph": 8.8
+    }
+  ],
+  "岡山県/湯原温泉郷": [
+    {
+      "name": "湯原温泉",
+      "locality": "真庭市",
+      "id": "OKY_104",
+      "spring": "湯原元湯",
+      "temperature": 48.5,
+      "ph": 9.09
+    }
+  ],
+  "広島県/鞆の浦温泉": [
+    {
+      "name": "鞆の浦温泉",
+      "locality": "福山市",
+      "id": "HRS_037",
+      "temperature": 17.7,
+      "ph": 7.8
+    }
+  ],
+  "山口県/川棚温泉": [
+    {
+      "name": "川棚温泉",
+      "locality": "下関市",
+      "id": "YMG_051",
+      "spring": "町有2号泉",
+      "temperature": 27.3,
+      "ph": 7.9
+    }
+  ],
+  "山口県/湯田温泉": [
+    {
+      "name": "湯田温泉",
+      "locality": "山口市",
+      "id": "YMG_005",
+      "spring": "市有9号泉",
+      "temperature": 28.5,
+      "ph": 7.4
+    }
+  ],
+  "徳島県/大歩危・祖谷周辺の温泉": [
+    {
+      "name": "大歩危温泉",
+      "locality": "山城町",
+      "id": "TKS_049",
+      "temperature": 18.0,
+      "ph": 8.0
+    }
+  ],
+  "香川県/こんぴら温泉郷": [
+    {
+      "name": "こんぴら温泉",
+      "locality": "琴平町",
+      "id": "KGW_017",
+      "temperature": 18.0,
+      "ph": 7.63
+    }
+  ],
+  "香川県/塩江温泉": [
+    {
+      "name": "塩江温泉",
+      "locality": "高松市",
+      "id": "KGW_003",
+      "temperature": 18.0,
+      "ph": 8.2
+    }
+  ],
+  "愛媛県/道後温泉": [
+    {
+      "name": "道後温泉",
+      "locality": "松山市",
+      "id": "EHM_012",
+      "spring": "第3号泉",
+      "temperature": 44.3,
+      "ph": 8.9
+    }
+  ],
+  "愛媛県/鈍川温泉": [
+    {
+      "name": "鈍川鉱泉",
+      "locality": "今治市",
+      "id": "EHM_139",
+      "spring": "第1源泉",
+      "temperature": 20.2,
+      "ph": 9.6
+    }
+  ],
+  "愛媛県/湯ノ浦温泉": [
+    {
+      "name": "湯ノ浦温泉",
+      "locality": "今治市",
+      "id": "EHM_158",
+      "spring": "第1源泉",
+      "temperature": 19.7,
+      "ph": 7.8
+    }
+  ],
+  "福岡県/原鶴・筑後川温泉": [
+    {
+      "name": "原鶴",
+      "locality": "朝倉郡杷木町志",
+      "id": "KYU127",
+      "spring": "寿泉",
+      "temperature": 55.2,
+      "ph": 8.3
+    },
+    {
+      "name": "筑後川",
+      "locality": "浮羽郡浮羽町古",
+      "id": "KYU131",
+      "spring": "桑の湯",
+      "temperature": 34.9,
+      "ph": 8.8
+    }
+  ],
+  "福岡県/二日市温泉": [
+    {
+      "name": "二日市",
+      "locality": "筑紫野市二日市",
+      "id": "KYU116",
+      "spring": "清泉閣",
+      "temperature": 48.0,
+      "ph": 8.4
+    }
+  ],
+  "福岡県/船小屋温泉郷": [
+    {
+      "name": "船小屋",
+      "locality": "筑後市尾島",
+      "id": "KYU117",
+      "spring": "第３号泉",
+      "temperature": 19.9,
+      "ph": 5.5
+    }
+  ],
+  "福岡県/脇田温泉": [
+    {
+      "name": "脇田",
+      "locality": "鞍手郡若宮町脇",
+      "id": "KYU120",
+      "spring": "脇田湯（安永孝義）",
+      "temperature": 27.7,
+      "ph": 9.3
+    }
+  ],
+  "佐賀県/嬉野温泉": [
+    {
+      "name": "嬉野",
+      "locality": "藤津郡嬉野町下",
+      "id": "KYU238",
+      "spring": "大正屋",
+      "temperature": 90.0,
+      "ph": 7.8
+    }
+  ],
+  "佐賀県/武雄温泉": [
+    {
+      "name": "武雄",
+      "locality": "武雄市武雄町",
+      "id": "KYU207",
+      "spring": "春慶屋",
+      "temperature": 49.0,
+      "ph": 8.7
+    }
+  ],
+  "佐賀県/古湯・熊の川温泉": [
+    {
+      "name": "古湯",
+      "locality": "佐賀郡富士町古",
+      "id": "KYU214",
+      "spring": "富士町第一",
+      "temperature": 43.0,
+      "ph": 9.5
+    },
+    {
+      "name": "熊の川",
+      "locality": "佐賀郡富士町上",
+      "id": "KYU213",
+      "spring": "熊の川荘",
+      "temperature": 32.0,
+      "ph": 8.5
+    }
+  ],
+  "長崎県/雲仙温泉": [
+    {
+      "name": "雲仙",
+      "locality": "南高来郡小浜町",
+      "id": "KYU323",
+      "spring": "雲仙観光ホテル",
+      "temperature": 94.0,
+      "ph": 1.8
+    }
+  ],
+  "長崎県/小浜温泉": [
+    {
+      "name": "小浜",
+      "locality": "南高来郡小浜町",
+      "id": "KYU322",
+      "spring": "小浜観光ホテル",
+      "temperature": 100.5,
+      "ph": 8.4
+    }
+  ],
+  "長崎県/島原温泉": [
+    {
+      "name": "島原",
+      "locality": "島原市元池町",
+      "id": "KYU306",
+      "spring": "県立島原温泉病院",
+      "temperature": 34.0,
+      "ph": 7.2
+    }
+  ],
+  "熊本県/植木温泉": [
+    {
+      "name": "植木",
+      "locality": "鹿本郡植木町米",
+      "id": "KYU426",
+      "spring": "植木温泉",
+      "temperature": 50.2,
+      "ph": 8.6
+    }
+  ],
+  "熊本県/小田・田の原・満願寺温泉": [
+    {
+      "name": "小田",
+      "locality": "阿蘇郡南小国町",
+      "id": "KYU440",
+      "spring": "泉の里",
+      "temperature": 62.5,
+      "ph": 7.9
+    },
+    {
+      "name": "満願寺",
+      "locality": "阿蘇郡南小国町",
+      "id": "KYU439",
+      "spring": "静泉荘",
+      "temperature": 45.9,
+      "ph": 6.7
+    }
+  ],
+  "熊本県/上天草温泉郷・下田温泉": [
+    {
+      "name": "下田",
+      "locality": "天草郡天草町下",
+      "id": "KYU466",
+      "temperature": 55.4,
+      "ph": 7.4
+    }
+  ],
+  "熊本県/菊池温泉": [
+    {
+      "name": "菊池",
+      "locality": "菊池市 東正観",
+      "id": "KYU417",
+      "spring": "望月旅館",
+      "temperature": 45.4,
+      "ph": 9.3
+    }
+  ],
+  "熊本県/黒川温泉": [
+    {
+      "name": "黒川",
+      "locality": "阿蘇郡南小国町",
+      "id": "KYU438",
+      "spring": "富士屋",
+      "temperature": 98.0,
+      "ph": 3.4
+    }
+  ],
+  "熊本県/杖立温泉": [
+    {
+      "name": "杖立",
+      "locality": "阿蘇郡小国町下",
+      "id": "KYU442",
+      "spring": "泉屋（渡辺秀利）",
+      "temperature": 98.0,
+      "ph": 8.8
+    }
+  ],
+  "熊本県/人吉温泉": [
+    {
+      "name": "人吉",
+      "locality": "人吉市宝来町",
+      "id": "KYU405",
+      "spring": "くまがわ荘",
+      "temperature": 46.7,
+      "ph": 7.7
+    }
+  ],
+  "熊本県/日奈久温泉": [
+    {
+      "name": "日奈久",
+      "locality": "八代市日奈久上",
+      "id": "KYU404",
+      "spring": "長州屋",
+      "temperature": 49.1,
+      "ph": 7.7
+    }
+  ],
+  "熊本県/山鹿・平山温泉": [
+    {
+      "name": "山鹿",
+      "locality": "山鹿市広町",
+      "id": "KYU414",
+      "spring": "末広旅館",
+      "temperature": 39.9,
+      "ph": 9.5
+    },
+    {
+      "name": "平山",
+      "locality": "玉名郡三加和町",
+      "id": "KYU421",
+      "spring": "平山温泉",
+      "temperature": 47.5,
+      "ph": 10.1
+    }
+  ],
+  "大分県/久住温泉": [
+    {
+      "name": "久住",
+      "locality": "直入郡久住町有",
+      "id": "KYU554",
+      "spring": "レゾネイトクラブくじゅ",
+      "temperature": 34.6,
+      "ph": 6.5
+    }
+  ],
+  "大分県/長湯温泉": [
+    {
+      "name": "長湯",
+      "locality": "直入郡直入町長",
+      "id": "KYU555",
+      "spring": "榎田温泉",
+      "temperature": 50.2,
+      "ph": 6.9
+    }
+  ],
+  "大分県/日田温泉": [
+    {
+      "name": "日田",
+      "locality": "日田市竹田新町",
+      "id": "KYU513",
+      "spring": "３号",
+      "temperature": 38.0,
+      "ph": 7.8
+    }
+  ],
+  "大分県/湯平温泉": [
+    {
+      "name": "湯平",
+      "locality": "大分郡湯布院町",
+      "id": "KYU545",
+      "spring": "金湯（大湯）",
+      "temperature": 88.4,
+      "ph": 7.4
+    }
+  ],
+  "宮崎県/青島温泉": [
+    {
+      "name": "青島",
+      "locality": "宮崎市折生迫",
+      "id": "KYU606",
+      "spring": "国民宿舎青島",
+      "temperature": 27.5,
+      "ph": 9.4
+    }
+  ]
+}

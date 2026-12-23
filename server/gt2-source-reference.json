@@ -1,0 +1,1666 @@
+{
+  "北海道/旭岳温泉・天人峡温泉": [
+    {
+      "name": "天人峡",
+      "locality": "上川郡東川町",
+      "temperatureMax": 57.0,
+      "phMax": 6.5,
+      "quality": "Na-SO_4"
+    }
+  ],
+  "北海道/朝里川温泉": [
+    {
+      "name": "朝里川",
+      "locality": "小樽市",
+      "temperatureMax": 45.0,
+      "phMax": 8.5,
+      "quality": "Ca・Na-Cl,Na-SO_4"
+    }
+  ],
+  "北海道/網走湖畔温泉郷": [
+    {
+      "name": "網走湖畔",
+      "locality": "網走市",
+      "temperatureMax": 27.0,
+      "phMax": 9.1,
+      "quality": "(Na-HCO_3)"
+    }
+  ],
+  "北海道/ウトロ温泉": [
+    {
+      "name": "ウトロ",
+      "locality": "斜里郡斜里町",
+      "temperatureMax": 78.0,
+      "phMax": 8.7,
+      "quality": "Na-Cl,Na-Cl・HCO_3"
+    }
+  ],
+  "北海道/温根湯温泉": [
+    {
+      "name": "温根湯",
+      "locality": "常呂郡留蕊町",
+      "temperatureMax": 50.4,
+      "phMax": 9.4,
+      "quality": "Na-Cl・HCO_3,Na-Cl"
+    }
+  ],
+  "北海道/カルルス温泉": [
+    {
+      "name": "カルルス",
+      "locality": "登別市",
+      "temperatureMax": 68.3,
+      "phMax": 7.3,
+      "quality": "Na-HCO_3・Cl,Na-SO_4"
+    }
+  ],
+  "北海道/川湯温泉（北海道）": [
+    {
+      "name": "川湯",
+      "locality": "川上郡弟子屈町",
+      "temperatureMax": 75.0,
+      "phMax": 8.3,
+      "quality": "Na-Cl・SO_4,酸性-Fe(2)-SO_4,Na-SO_4・HCO_3"
+    }
+  ],
+  "北海道/北湯沢温泉": [
+    {
+      "name": "北湯沢",
+      "locality": "有珠郡大滝村",
+      "temperatureMax": 91.9,
+      "phMax": 8.3,
+      "quality": "Na-Cl・SO_4"
+    }
+  ],
+  "北海道/定山渓温泉": [
+    {
+      "name": "定山渓",
+      "locality": "札幌市",
+      "temperatureMax": 80.0,
+      "phMax": 7.3,
+      "quality": "Na-Cl"
+    }
+  ],
+  "北海道/層雲峡温泉": [
+    {
+      "name": "層雲峡",
+      "locality": "上川郡上川町",
+      "temperatureMax": 88.4,
+      "quality": "Na-HCO_3"
+    }
+  ],
+  "北海道/洞爺湖温泉": [
+    {
+      "name": "洞爺湖",
+      "locality": "蛇田郡蛇田町",
+      "temperatureMax": 65.5,
+      "phMax": 7.5,
+      "quality": "Na・Ca-Cl・SO_4,Na-SO_4・Cl・HCO_3,Na・Ca-HCO_3"
+    }
+  ],
+  "北海道/十勝川温泉": [
+    {
+      "name": "十勝川",
+      "locality": "河東郡音更町",
+      "temperatureMax": 54.5,
+      "phMax": 8.2,
+      "quality": "Na-Cl,Na-Cl・HCO_3(Na-HCO_3)"
+    }
+  ],
+  "北海道/十勝岳温泉": [
+    {
+      "name": "十勝岳",
+      "locality": "空知郡上富良野町",
+      "temperatureMax": 90.0,
+      "phMax": 2.4,
+      "quality": "酸性-Fe(2)-SO_4"
+    }
+  ],
+  "北海道/登別温泉": [
+    {
+      "name": "登別",
+      "locality": "登別市",
+      "temperatureMax": 98.0,
+      "phMax": 7.8,
+      "quality": "Na・Ca-Cl,含S・Fe(2)-Ca-SO_4(H_2S型)"
+    }
+  ],
+  "青森県/浅虫温泉": [
+    {
+      "name": "浅虫",
+      "locality": "青森市",
+      "temperatureMax": 80.0,
+      "phMax": 8.4,
+      "quality": "Na・Ca-SO_4・Cl"
+    }
+  ],
+  "青森県/大鰐温泉": [
+    {
+      "name": "大鰐",
+      "locality": "南津軽郡大鰐町",
+      "temperatureMax": 81.0,
+      "phMax": 7.5,
+      "quality": "Na・Ca-Cl,Na・Ca-Cl・SO_4"
+    }
+  ],
+  "青森県/下風呂・薬研温泉": [
+    {
+      "name": "下風呂",
+      "locality": "下北郡風間浦村",
+      "temperatureMax": 80.0,
+      "phMax": 2.8,
+      "quality": "含S-Na・Ca-Cl・SO_4(H_2S型)"
+    },
+    {
+      "name": "薬研",
+      "locality": "下北郡風大畑町",
+      "temperatureMax": 57.0,
+      "phMax": 7.9,
+      "quality": "(Na・Ca-SO_4)"
+    }
+  ],
+  "青森県/八甲田温泉・酸ヶ湯温泉": [
+    {
+      "name": "八甲田",
+      "locality": "青森市",
+      "temperatureMax": 64.4,
+      "phMax": 7.4,
+      "quality": "酸性-Ca-SO_4、Na・Ca-SO_4"
+    }
+  ],
+  "岩手県/八幡平温泉郷": [
+    {
+      "name": "八幡平",
+      "locality": "岩手郡松尾村",
+      "temperatureMax": 42.5,
+      "phMax": 8.2,
+      "quality": "含S-Na-SO_4・Cl・HCO_3"
+    }
+  ],
+  "岩手県/花巻温泉郷": [
+    {
+      "name": "花巻",
+      "locality": "花巻市",
+      "temperatureMax": 72.5,
+      "phMax": 7.7,
+      "quality": "単純S泉"
+    }
+  ],
+  "岩手県/盛岡つなぎ温泉・鶯宿温泉": [
+    {
+      "name": "鶯宿",
+      "locality": "岩手郡雫石町",
+      "temperatureMax": 59.0,
+      "phMax": 9.0,
+      "quality": "単純S泉(H_2S型)"
+    }
+  ],
+  "宮城県/青根温泉": [
+    {
+      "name": "青根",
+      "locality": "柴田郡川崎町",
+      "temperatureMax": 56.0,
+      "phMax": 7.1,
+      "quality": "Na-SO_4・Cl"
+    }
+  ],
+  "宮城県/秋保温泉": [
+    {
+      "name": "秋保",
+      "locality": "仙台市",
+      "temperatureMax": 60.4,
+      "phMax": 7.2,
+      "quality": "Na・Ca-Cl,Na-Cl・SO_4,Na・Ca-Cl・SO_4"
+    }
+  ],
+  "宮城県/鎌先温泉・小原温泉": [
+    {
+      "name": "鎌先",
+      "locality": "白石市",
+      "temperatureMax": 47.0,
+      "phMax": 6.6,
+      "quality": "Na-Cl・SO_4"
+    },
+    {
+      "name": "小原",
+      "locality": "白石市",
+      "temperatureMax": 68.3,
+      "phMax": 8.2,
+      "quality": "(Na-SO_4・Cl)"
+    }
+  ],
+  "宮城県/作並温泉": [
+    {
+      "name": "作並",
+      "locality": "仙台市",
+      "temperatureMax": 61.0,
+      "phMax": 8.4,
+      "quality": "Na-SO_4・Cl"
+    }
+  ],
+  "宮城県/遠刈田温泉": [
+    {
+      "name": "遠刈田",
+      "locality": "刈田郡蔵王町",
+      "temperatureMax": 85.2,
+      "phMax": 9.5,
+      "quality": "Na-SO_4・Cl,Na-Cl・SO_4"
+    }
+  ],
+  "宮城県/鳴子温泉郷": [
+    {
+      "name": "鳴子",
+      "locality": "玉造郡鳴子町",
+      "temperatureMax": 99.2,
+      "phMax": 9.1,
+      "quality": "Na-HCO_3,Na-SO_4・Cl"
+    }
+  ],
+  "宮城県/松島温泉": [
+    {
+      "name": "松島",
+      "locality": "宮城郡松島町",
+      "temperatureMax": 25.0,
+      "quality": "Na-Cl"
+    }
+  ],
+  "秋田県/湯瀬温泉・大湯温泉": [
+    {
+      "name": "湯瀬",
+      "locality": "鹿角市",
+      "temperatureMax": 67.5,
+      "phMax": 9.2,
+      "quality": "単純S泉"
+    },
+    {
+      "name": "大湯",
+      "locality": "雄勝郡皆瀬村",
+      "temperatureMax": 99.8,
+      "phMax": 9.8,
+      "quality": "Na-Cl"
+    }
+  ],
+  "山形県/赤湯温泉": [
+    {
+      "name": "赤湯",
+      "locality": "南陽市",
+      "temperatureMax": 66.0,
+      "phMax": 7.6,
+      "quality": "含S-Na・Ca-Cl"
+    }
+  ],
+  "山形県/小野川温泉": [
+    {
+      "name": "小野川",
+      "locality": "米沢市",
+      "temperatureMax": 74.3,
+      "phMax": 6.8,
+      "quality": "含S-Na・Ca-Cl"
+    }
+  ],
+  "山形県/銀山温泉": [
+    {
+      "name": "銀山",
+      "locality": "尾花沢市",
+      "temperatureMax": 64.0,
+      "phMax": 6.8,
+      "quality": "含S-Na-Cl"
+    }
+  ],
+  "山形県/蔵王温泉": [
+    {
+      "name": "蔵王",
+      "locality": "山形市",
+      "temperatureMax": 65.4,
+      "phMax": 1.3,
+      "quality": "酸性-含Fe(2+3)・S-Al-SO_4"
+    }
+  ],
+  "山形県/白布温泉": [
+    {
+      "name": "白布",
+      "locality": "米沢市",
+      "temperatureMax": 61.3,
+      "phMax": 7.2,
+      "quality": "含S-Ca-SO_4"
+    }
+  ],
+  "山形県/瀬見温泉・赤倉温泉": [
+    {
+      "name": "瀬見",
+      "locality": "最上郡最上町",
+      "temperatureMax": 68.0,
+      "phMax": 7.5,
+      "quality": "Na・Ca-Cl・SO_4"
+    },
+    {
+      "name": "赤倉",
+      "locality": "最上郡最上町",
+      "temperatureMax": 73.5,
+      "phMax": 8.2,
+      "quality": "Na・Ca-SO_4"
+    }
+  ],
+  "山形県/天童温泉": [
+    {
+      "name": "天童",
+      "locality": "天童市",
+      "temperatureMax": 69.0,
+      "phMax": 8.2,
+      "quality": "Na・Ca-SO_4"
+    }
+  ],
+  "山形県/肘折温泉": [
+    {
+      "name": "肘折",
+      "locality": "最上郡大蔵村",
+      "temperatureMax": 86.8,
+      "phMax": 7.3,
+      "quality": "Na-Cl・HCO_3"
+    }
+  ],
+  "山形県/湯田川温泉": [
+    {
+      "name": "湯田川",
+      "locality": "鶴岡市",
+      "temperatureMax": 43.5,
+      "phMax": 8.6,
+      "quality": "Na・Ca-SO_4"
+    }
+  ],
+  "福島県/熱塩温泉": [
+    {
+      "name": "熱塩",
+      "locality": "耶麻郡熱塩加納村",
+      "temperatureMax": 72.0,
+      "phMax": 7.0,
+      "quality": "Ca・Mg・Na-Cl"
+    }
+  ],
+  "福島県/飯坂温泉": [
+    {
+      "name": "飯坂",
+      "locality": "福島市",
+      "temperatureMax": 76.5,
+      "phMax": 8.1,
+      "quality": "(Ca・Na-SO_4)"
+    }
+  ],
+  "福島県/猪苗代温泉": [
+    {
+      "name": "猪苗代",
+      "locality": "耶麻郡猪苗代町",
+      "temperatureMax": 25.1,
+      "quality": "単純S泉"
+    }
+  ],
+  "福島県/高湯温泉": [
+    {
+      "name": "高湯",
+      "locality": "福島市",
+      "temperatureMax": 49.0,
+      "phMax": 2.8,
+      "quality": "酸性-含S・(Na)-SO_4(H_2S型)"
+    }
+  ],
+  "福島県/土湯温泉": [
+    {
+      "name": "土湯",
+      "locality": "福島市",
+      "temperatureMax": 95.2,
+      "phMax": 8.9,
+      "quality": "Na-HCO_3,Na-SO_4"
+    }
+  ],
+  "福島県/羽鳥湖温泉": [
+    {
+      "name": "羽鳥湖",
+      "locality": "岩瀬郡天栄村",
+      "temperatureMax": 41.3
+    }
+  ],
+  "福島県/磐梯熱海温泉": [
+    {
+      "name": "磐梯熱海",
+      "locality": "郡山市",
+      "temperatureMax": 54.2,
+      "phMax": 9.1,
+      "quality": "(Na-SO_4・Cl),単純S泉(H_2S型)"
+    }
+  ],
+  "群馬県/赤城温泉": [
+    {
+      "name": "赤城",
+      "locality": "勢多郡宮城村",
+      "temperatureMax": 43.5,
+      "phMax": 6.7,
+      "quality": "Ca・Mg・Na-HCO_3"
+    }
+  ],
+  "群馬県/伊香保温泉": [
+    {
+      "name": "伊香保",
+      "locality": "北群馬郡伊香保町",
+      "temperatureMax": 67.8,
+      "phMax": 7.6,
+      "quality": "Ca・Na-SO_4・HCO_3・Cl"
+    }
+  ],
+  "群馬県/磯部温泉": [
+    {
+      "name": "磯部",
+      "locality": "安中市",
+      "temperatureMax": 25.4,
+      "phMax": 7.6,
+      "quality": "Na-Cl・HCO_3強塩泉"
+    }
+  ],
+  "群馬県/老神温泉": [
+    {
+      "name": "老神",
+      "locality": "利根郡利根村",
+      "temperatureMax": 66.0,
+      "phMax": 8.9,
+      "quality": "単純S泉(H_2S型)"
+    }
+  ],
+  "群馬県/片品温泉郷": [
+    {
+      "name": "片品",
+      "locality": "利根郡片品村",
+      "temperatureMax": 53.0,
+      "phMax": 8.9,
+      "quality": "(Na-Cl・SO_4・HCO_3)"
+    }
+  ],
+  "群馬県/川原湯温泉": [
+    {
+      "name": "川原湯",
+      "locality": "吾妻郡長野原町",
+      "temperatureMax": 72.0,
+      "phMax": 8.0,
+      "quality": "Ca・Na-SO_4・Cl"
+    }
+  ],
+  "群馬県/草津温泉": [
+    {
+      "name": "草津",
+      "locality": "吾妻郡草津町",
+      "temperatureMax": 63.5,
+      "phMax": 1.55,
+      "quality": "酸性-含Fe・S-Al・Ca-SO_4・Cl(H_2S型),酸性-含AS-Al-SO_4・Cl"
+    }
+  ],
+  "群馬県/尻焼温泉": [
+    {
+      "name": "尻焼",
+      "locality": "吾妻郡六合村",
+      "temperatureMax": 55.0,
+      "phMax": 7.8,
+      "quality": "Ca・Na-SO_4・Cl"
+    }
+  ],
+  "群馬県/万座温泉": [
+    {
+      "name": "万座",
+      "locality": "吾妻郡嬬恋村",
+      "temperatureMax": 96.1,
+      "phMax": 7.35,
+      "quality": "酸性-含Fe・S-Na-SO_4・Cl(H_2S型)"
+    }
+  ],
+  "埼玉県/和銅鉱泉": [
+    {
+      "name": "和銅",
+      "locality": "秩父市",
+      "temperatureMax": 13.8,
+      "phMax": 7.3,
+      "quality": "単純S泉(H_2S型)"
+    }
+  ],
+  "神奈川県/中川温泉": [
+    {
+      "name": "中川",
+      "locality": "足柄郡山北町",
+      "temperatureMax": 39.6,
+      "phMax": 10.3,
+      "quality": "(Na-HCO_3)"
+    }
+  ],
+  "神奈川県/七沢温泉": [
+    {
+      "name": "七沢",
+      "locality": "厚木市",
+      "temperatureMax": 22.1,
+      "phMax": 9.6,
+      "quality": "(Na-HCO_3)"
+    }
+  ],
+  "新潟県/糸魚川温泉": [
+    {
+      "name": "糸魚川",
+      "locality": "糸魚川市",
+      "temperatureMax": 100.5,
+      "phMax": 7.6,
+      "quality": "Na・Ca-Cl"
+    }
+  ],
+  "新潟県/岩室温泉": [
+    {
+      "name": "岩室",
+      "locality": "西蒲原郡岩室村",
+      "temperatureMax": 17.6,
+      "phMax": 7.3,
+      "quality": "Na-Cl,Ca・Na-HCO_3・Cl"
+    }
+  ],
+  "新潟県/鵜の浜温泉": [
+    {
+      "name": "鵜の浜",
+      "locality": "中頚城郡大潟町",
+      "temperatureMax": 24.8,
+      "phMax": 7.6,
+      "quality": "Na-Cl,Na-Cl・HCO_3"
+    }
+  ],
+  "新潟県/越後湯沢温泉": [
+    {
+      "name": "越後湯沢",
+      "locality": "南魚沼郡湯沢町",
+      "temperatureMax": 85.0,
+      "phMax": 7.78,
+      "quality": "Na-Cl,Na-Cl・SO_4"
+    }
+  ],
+  "新潟県/大湯温泉": [
+    {
+      "name": "大湯",
+      "locality": "北魚沼郡湯谷村",
+      "temperatureMax": 56.0,
+      "phMax": 10.0,
+      "quality": "Na-Cl,(Ca・Na-SO_4・Cl)"
+    }
+  ],
+  "新潟県/貝掛温泉": [
+    {
+      "name": "貝掛",
+      "locality": "南魚沼郡湯沢町",
+      "temperatureMax": 36.8,
+      "quality": "Na・Ca-Cl"
+    }
+  ],
+  "新潟県/麒麟山温泉": [
+    {
+      "name": "麒麟山",
+      "locality": "東蒲原郡鹿瀬町",
+      "temperatureMax": 48.0,
+      "phMax": 7.9,
+      "quality": "Na-Cl・SO_4,Na・Ca-SO_4"
+    }
+  ],
+  "新潟県/咲花温泉": [
+    {
+      "name": "咲花",
+      "locality": "五泉市",
+      "temperatureMax": 53.9,
+      "phMax": 8.4,
+      "quality": "単純S泉,含S-Na-Cl"
+    }
+  ],
+  "新潟県/瀬波温泉": [
+    {
+      "name": "瀬波",
+      "locality": "村上市",
+      "temperatureMax": 98.0,
+      "phMax": 9.1,
+      "quality": "Na-Cl"
+    }
+  ],
+  "新潟県/月岡温泉": [
+    {
+      "name": "月岡",
+      "locality": "北蒲原郡豊浦町",
+      "temperatureMax": 50.0,
+      "phMax": 7.35,
+      "quality": "含S-Na-Cl"
+    }
+  ],
+  "新潟県/栃尾又温泉": [
+    {
+      "name": "栃尾又",
+      "locality": "北魚沼郡湯谷村",
+      "temperatureMax": 38.0,
+      "phMax": 8.4,
+      "quality": "単純Rn泉"
+    }
+  ],
+  "新潟県/松之山温泉": [
+    {
+      "name": "松之山",
+      "locality": "東頚城郡松之山町",
+      "temperatureMax": 98.0,
+      "phMax": 7.85,
+      "quality": "Na・Ca-Cl,Na-Cl"
+    }
+  ],
+  "新潟県/六日町温泉": [
+    {
+      "name": "六日町",
+      "locality": "南魚沼郡六日町",
+      "temperatureMax": 62.3,
+      "phMax": 7.8,
+      "quality": "Na-Cl"
+    }
+  ],
+  "新潟県/弥彦温泉": [
+    {
+      "name": "弥彦",
+      "locality": "西蒲原郡弥彦村",
+      "temperatureMax": 25.1,
+      "phMax": 7.3,
+      "quality": "含S-Na-Cl"
+    }
+  ],
+  "新潟県/湯田上温泉": [
+    {
+      "name": "湯田上",
+      "locality": "南蒲原郡田上町",
+      "temperatureMax": 33.1,
+      "phMax": 6.5,
+      "quality": "Na-Cl"
+    }
+  ],
+  "山梨県/石和温泉": [
+    {
+      "name": "石和",
+      "locality": "東八代郡石和町",
+      "temperatureMax": 66.5,
+      "phMax": 9.4,
+      "quality": "(Na-Cl)"
+    }
+  ],
+  "山梨県/下部温泉": [
+    {
+      "name": "下部",
+      "locality": "西八代郡下部町",
+      "temperatureMax": 32.4,
+      "phMax": 7.2,
+      "quality": "(Na・Ca-SO_4)"
+    }
+  ],
+  "山梨県/積翠寺温泉": [
+    {
+      "name": "積翠寺",
+      "locality": "甲府市",
+      "temperatureMax": 20.0,
+      "quality": "酸性-Fe(2)-SO_4"
+    }
+  ],
+  "山梨県/真木温泉": [
+    {
+      "name": "真木",
+      "locality": "大月市",
+      "temperatureMax": 15.1,
+      "phMax": 10.3,
+      "quality": "単純S泉"
+    }
+  ],
+  "山梨県/湯村温泉（山梨）": [
+    {
+      "name": "湯村",
+      "locality": "甲府市",
+      "temperatureMax": 50.0,
+      "phMax": 8.3,
+      "quality": "Na・Ca-Cl・SO_4,Na-Cl"
+    }
+  ],
+  "長野県/浅間温泉": [
+    {
+      "name": "浅間",
+      "locality": "松本市",
+      "temperatureMax": 52.8,
+      "phMax": 8.6,
+      "quality": "(Na-SO_4)"
+    }
+  ],
+  "長野県/鹿教湯温泉": [
+    {
+      "name": "鹿教湯",
+      "locality": "小県郡丸子町",
+      "temperatureMax": 53.5,
+      "phMax": 8.1,
+      "quality": "(Na・Ca-SO_4)"
+    }
+  ],
+  "長野県/上高地温泉": [
+    {
+      "name": "上高地",
+      "locality": "南安曇郡安曇村",
+      "temperatureMax": 55.0,
+      "phMax": 7.2,
+      "quality": "(Na-HCO_3・SO_4)"
+    }
+  ],
+  "長野県/上諏訪温泉": [
+    {
+      "name": "上諏訪",
+      "locality": "諏訪市",
+      "temperatureMax": 96.0,
+      "phMax": 8.6,
+      "quality": "(Na-Cl)"
+    }
+  ],
+  "長野県/下諏訪温泉": [
+    {
+      "name": "下諏訪",
+      "locality": "諏訪郡下諏訪町",
+      "temperatureMax": 90.0,
+      "phMax": 8.4,
+      "quality": "Na-SO_4・Cl"
+    }
+  ],
+  "長野県/白骨温泉": [
+    {
+      "name": "白骨",
+      "locality": "南安曇郡安曇村",
+      "temperatureMax": 48.7,
+      "phMax": 6.4,
+      "quality": "(Ca-HCO_3),単純S泉(H_2S型)"
+    }
+  ],
+  "長野県/野沢温泉": [
+    {
+      "name": "野沢",
+      "locality": "下高井郡野沢温泉村",
+      "temperatureMax": 89.2,
+      "phMax": 9.2,
+      "quality": "単純S泉"
+    }
+  ],
+  "長野県/昼神温泉": [
+    {
+      "name": "昼神",
+      "locality": "下伊那郡阿智村",
+      "temperatureMax": 39.0,
+      "quality": "単純S泉"
+    }
+  ],
+  "長野県/別所温泉": [
+    {
+      "name": "別所",
+      "locality": "上田市",
+      "temperatureMax": 48.8,
+      "phMax": 8.9,
+      "quality": "単純S泉"
+    }
+  ],
+  "茨城県/磯原温泉": [
+    {
+      "name": "磯原",
+      "locality": "北茨城市",
+      "temperatureMax": 18.5,
+      "phMax": 8.2,
+      "quality": "Na-Cl,Ca-HCO_3,Na-Cl・HCO_3"
+    }
+  ],
+  "茨城県/筑波温泉": [
+    {
+      "name": "筑波",
+      "locality": "つくば市",
+      "temperatureMax": 42.0
+    }
+  ],
+  "茨城県/平潟港温泉": [
+    {
+      "name": "平潟港",
+      "locality": "北茨城市",
+      "temperatureMax": 63.4,
+      "quality": "Na・Ca-Cl,Na-Cl,Na-Cl・HCO_3"
+    }
+  ],
+  "栃木県/板室温泉": [
+    {
+      "name": "板室",
+      "locality": "黒磯市",
+      "temperatureMax": 49.7,
+      "phMax": 10.3,
+      "quality": "Na-SO_4"
+    }
+  ],
+  "栃木県/大田原温泉": [
+    {
+      "name": "大田原",
+      "locality": "大田原市",
+      "temperatureMax": 47.6,
+      "phMax": 8.9,
+      "quality": "Na-Cl"
+    }
+  ],
+  "栃木県/川治温泉": [
+    {
+      "name": "川治",
+      "locality": "塩谷郡藤原町",
+      "temperatureMax": 48.8,
+      "phMax": 8.9,
+      "quality": "(Na-Cl・SO_4)"
+    }
+  ],
+  "栃木県/川俣温泉": [
+    {
+      "name": "川俣",
+      "locality": "塩谷郡栗山村",
+      "temperatureMax": 96.6,
+      "phMax": 8.8,
+      "quality": "Na-Cl,Na-Cl・HCO_3"
+    }
+  ],
+  "栃木県/喜連川温泉": [
+    {
+      "name": "喜連川",
+      "locality": "塩谷郡喜連川町",
+      "temperatureMax": 49.2,
+      "phMax": 9.2,
+      "quality": "含S,Na-Cl,Na-Cl"
+    }
+  ],
+  "栃木県/鬼怒川温泉": [
+    {
+      "name": "鬼怒川",
+      "locality": "塩谷郡藤原町",
+      "temperatureMax": 67.0,
+      "phMax": 9.3,
+      "quality": "(Na-SO_4・Cl)"
+    }
+  ],
+  "栃木県/日光湯元温泉": [
+    {
+      "name": "日光湯元",
+      "locality": "日光市",
+      "temperatureMax": 77.3,
+      "phMax": 7.0,
+      "quality": "含S-Ca-SO_4(H_2S型)"
+    }
+  ],
+  "栃木県/湯西川温泉": [
+    {
+      "name": "湯西川",
+      "locality": "塩谷郡栗山村",
+      "temperatureMax": 52.7,
+      "phMax": 8.7,
+      "quality": "(Na-HCO_3)"
+    }
+  ],
+  "岐阜県/恵那峡温泉": [
+    {
+      "name": "恵那峡",
+      "locality": "恵那市",
+      "temperatureMax": 18.5,
+      "phMax": 7.6,
+      "quality": "単純Rn泉"
+    }
+  ],
+  "岐阜県/下呂温泉": [
+    {
+      "name": "下呂",
+      "locality": "益田郡下呂町",
+      "temperatureMax": 83.0,
+      "phMax": 10.1,
+      "quality": "(Na-Cl・HCO_3),単純S泉(H_2S型)"
+    }
+  ],
+  "岐阜県/長良川温泉": [
+    {
+      "name": "長良川",
+      "locality": "岐阜市",
+      "temperatureMax": 14.0,
+      "phMax": 6.6,
+      "quality": "Fe(II)-HCO_3"
+    }
+  ],
+  "岐阜県/濁河温泉": [
+    {
+      "name": "濁河",
+      "locality": "益田郡小坂町",
+      "temperatureMax": 54.0,
+      "phMax": 6.6,
+      "quality": "Na・Ca-HCO_3・SO_4,Na・Mg・Ca-SO_4・HCO_3"
+    }
+  ],
+  "岐阜県/飛騨高山温泉": [
+    {
+      "name": "飛騨高山",
+      "locality": "高山市",
+      "temperatureMax": 30.1,
+      "phMax": 8.1,
+      "quality": "Na-Cl・HCO_3"
+    }
+  ],
+  "静岡県/伊東温泉・宇佐美温泉": [
+    {
+      "name": "伊東",
+      "locality": "伊東市",
+      "temperatureMax": 56.5,
+      "phMax": 8.0,
+      "quality": "Na・Ca-Cl,Na-Cl,Na・Ca-SO_4・Cl"
+    }
+  ],
+  "静岡県/梅ヶ島温泉": [
+    {
+      "name": "梅ヶ島",
+      "locality": "静岡市",
+      "temperatureMax": 37.6,
+      "phMax": 7.5,
+      "quality": "単純S泉"
+    }
+  ],
+  "静岡県/雲見温泉": [
+    {
+      "name": "雲見",
+      "locality": "賀茂郡松崎町",
+      "temperatureMax": 42.0,
+      "phMax": 7.6,
+      "quality": "Ca・Na-Cl"
+    }
+  ],
+  "静岡県/下賀茂温泉": [
+    {
+      "name": "下賀茂",
+      "locality": "賀茂郡南伊豆町",
+      "temperatureMax": 100.0,
+      "phMax": 8.3,
+      "quality": "Na・Ca-Cl"
+    }
+  ],
+  "静岡県/下田温泉": [
+    {
+      "name": "下田",
+      "locality": "下田市",
+      "temperatureMax": 30.6,
+      "phMax": 8.6,
+      "quality": "(Na-Cl)"
+    }
+  ],
+  "静岡県/修善寺温泉": [
+    {
+      "name": "修善寺",
+      "locality": "田方郡修善寺町",
+      "temperatureMax": 76.8,
+      "phMax": 8.3,
+      "quality": "Na-Cl,Na-Cl・SO_4,Na-SO_4・Cl"
+    }
+  ],
+  "静岡県/寸又峡温泉": [
+    {
+      "name": "寸又峡",
+      "locality": "榛原郡本川根町",
+      "temperatureMax": 42.9,
+      "phMax": 8.4,
+      "quality": "単純S泉"
+    }
+  ],
+  "静岡県/土肥温泉": [
+    {
+      "name": "土肥",
+      "locality": "田方郡土肥町",
+      "temperatureMax": 63.5,
+      "phMax": 7.9,
+      "quality": "Na・Ca-SO_4・Cl"
+    }
+  ],
+  "静岡県/堂ヶ島温泉": [
+    {
+      "name": "堂ヶ島",
+      "locality": "賀茂郡西伊豆町",
+      "temperatureMax": 49.8,
+      "phMax": 8.9,
+      "quality": "Na・Ca-Cl"
+    }
+  ],
+  "静岡県/三ヶ日温泉": [
+    {
+      "name": "三ヶ日",
+      "locality": "引佐郡三ヶ日町",
+      "temperatureMax": 13.5,
+      "phMax": 5.6,
+      "quality": "単純Fe(II)泉(HCO_3型),単純S泉(H_2S型)"
+    }
+  ],
+  "静岡県/雄踏温泉": [
+    {
+      "name": "雄踏",
+      "locality": "浜名郡雄踏町",
+      "temperatureMax": 27.0,
+      "quality": "Na・Ca-Cl"
+    }
+  ],
+  "愛知県/笹戸温泉": [
+    {
+      "name": "笹戸",
+      "locality": "東加茂郡旭町",
+      "temperatureMax": 19.5,
+      "phMax": 9.8,
+      "quality": "単純S泉"
+    }
+  ],
+  "愛知県/南知多温泉郷": [
+    {
+      "name": "南知多",
+      "locality": "知多郡南知多町",
+      "quality": "Na-Cl強塩泉"
+    }
+  ],
+  "愛知県/湯谷温泉": [
+    {
+      "name": "湯谷",
+      "locality": "南設楽郡鳳来町",
+      "temperatureMax": 19.5,
+      "phMax": 7.5,
+      "quality": "Na・Ca-Cl"
+    }
+  ],
+  "三重県/湯の山温泉": [
+    {
+      "name": "湯の山",
+      "locality": "三重郡菰野町",
+      "temperatureMax": 27.0,
+      "phMax": 8.9,
+      "quality": "単純Rn泉"
+    }
+  ],
+  "富山県/宇奈月温泉": [
+    {
+      "name": "宇奈月",
+      "locality": "下新川郡宇奈月町",
+      "temperatureMax": 98.5,
+      "phMax": 8.0,
+      "quality": "(Na-Cl)"
+    }
+  ],
+  "富山県/金太郎温泉": [
+    {
+      "name": "金太郎",
+      "locality": "魚津市",
+      "temperatureMax": 74.0,
+      "phMax": 6.9,
+      "quality": "含S-Na・Ca-Cl"
+    }
+  ],
+  "富山県/庄川温泉郷": [
+    {
+      "name": "庄川",
+      "locality": "東礪波郡庄川町",
+      "temperatureMax": 14.9,
+      "phMax": 7.5,
+      "quality": "含CO_2-Ca・Mg・Na-HCO_3・Cl,Na・Ca-Cl"
+    }
+  ],
+  "富山県/富山温泉": [
+    {
+      "name": "富山",
+      "locality": "富山市",
+      "temperatureMax": 14.2,
+      "phMax": 6.4,
+      "quality": "単純Fe(II)泉(HCO_3型)"
+    }
+  ],
+  "石川県/白峰温泉": [
+    {
+      "name": "白峰",
+      "locality": "石川郡白峰村",
+      "temperatureMax": 40.1,
+      "phMax": 7.4,
+      "quality": "Na-HCO_3"
+    }
+  ],
+  "石川県/辰口温泉": [
+    {
+      "name": "辰口",
+      "locality": "能美郡辰口町",
+      "temperatureMax": 26.0,
+      "phMax": 7.7,
+      "quality": "Na-SO_4・Cl,Na-Cl・SO_4"
+    }
+  ],
+  "石川県/湯涌温泉": [
+    {
+      "name": "湯涌",
+      "locality": "金沢市",
+      "temperatureMax": 45.3,
+      "phMax": 7.6,
+      "quality": "Na・Ca-Cl・SO_4"
+    }
+  ],
+  "石川県/和倉温泉": [
+    {
+      "name": "和倉",
+      "locality": "七尾市",
+      "temperatureMax": 95.8,
+      "phMax": 8.0,
+      "quality": "Na・Ca-Cl"
+    }
+  ],
+  "石川県/輪島温泉郷": [
+    {
+      "name": "輪島",
+      "locality": "輪島市",
+      "temperatureMax": 20.8,
+      "phMax": 8.0,
+      "quality": "Na-Cl"
+    }
+  ],
+  "福井県/勝山温泉": [
+    {
+      "name": "勝山",
+      "locality": "勝山市",
+      "temperatureMax": 40.7,
+      "quality": "Na・Mg・Ca-Cl・HCO_3"
+    }
+  ],
+  "京都府/嵐山温泉": [
+    {
+      "name": "嵐山",
+      "locality": "京都市西京区",
+      "temperatureMax": 18.5,
+      "phMax": 4.0,
+      "quality": "単純S泉(H_2S型)"
+    }
+  ],
+  "京都府/木津温泉": [
+    {
+      "name": "木津",
+      "locality": "竹野郡網野町",
+      "temperatureMax": 40.2,
+      "phMax": 8.5,
+      "quality": "(Na-SO_4・Cl)"
+    }
+  ],
+  "京都府/丹後温泉": [
+    {
+      "name": "丹後",
+      "locality": "竹野郡丹後町",
+      "temperatureMax": 40.9,
+      "phMax": 8.08,
+      "quality": "Na・Ca-SO_4"
+    }
+  ],
+  "京都府/るり渓温泉": [
+    {
+      "name": "るり渓",
+      "locality": "船井郡園部町",
+      "temperatureMax": 13.3,
+      "phMax": 7.4,
+      "quality": "単純弱Rn泉"
+    }
+  ],
+  "大阪府/伏尾温泉": [
+    {
+      "name": "伏尾",
+      "locality": "池田市",
+      "temperatureMax": 24.0,
+      "quality": "単純Rn泉"
+    }
+  ],
+  "兵庫県/有馬温泉": [
+    {
+      "name": "有馬",
+      "locality": "神戸市北区",
+      "temperatureMax": 98.0,
+      "phMax": 6.7,
+      "quality": "含Fe-Na-Cl強塩泉"
+    }
+  ],
+  "兵庫県/香住温泉郷": [
+    {
+      "name": "香住",
+      "locality": "城崎郡香住町",
+      "temperatureMax": 31.0
+    }
+  ],
+  "兵庫県/城崎温泉": [
+    {
+      "name": "城崎",
+      "locality": "城崎市",
+      "temperatureMax": 75.0,
+      "phMax": 7.3,
+      "quality": "Na・Mg(・Ca)-Cl"
+    }
+  ],
+  "兵庫県/塩田温泉": [
+    {
+      "name": "塩田",
+      "locality": "飾磨郡夢前町",
+      "temperatureMax": 16.0,
+      "phMax": 6.6,
+      "quality": "Na-HCO_3・Cl"
+    }
+  ],
+  "兵庫県/宝塚・武田尾温泉": [
+    {
+      "name": "宝塚",
+      "locality": "宝塚市",
+      "temperatureMax": 16.0,
+      "phMax": 5.0,
+      "quality": "Na・Mg(・Ca)-Cl"
+    },
+    {
+      "name": "武田尾",
+      "locality": "西宮市",
+      "temperatureMax": 27.3
+    }
+  ],
+  "兵庫県/浜坂温泉郷": [
+    {
+      "name": "浜坂",
+      "locality": "美方郡浜坂町",
+      "temperatureMax": 76.0,
+      "phMax": 7.2,
+      "quality": "Na-Cl"
+    }
+  ],
+  "兵庫県/湯村温泉（兵庫）": [
+    {
+      "name": "湯村",
+      "locality": "美方郡温泉町",
+      "temperatureMax": 95.3,
+      "phMax": 8.3,
+      "quality": "(Na-HCO_3・Cl)"
+    }
+  ],
+  "和歌山県/加太・和歌浦・有田の温泉": [
+    {
+      "name": "加太",
+      "locality": "和歌山市",
+      "temperatureMax": 29.0,
+      "quality": "Na-HCO_3"
+    }
+  ],
+  "和歌山県/川湯温泉（和歌山）": [
+    {
+      "name": "川湯",
+      "locality": "東牟婁郡本宮町",
+      "temperatureMax": 70.0,
+      "phMax": 8.0,
+      "quality": "Na-HCO_3・Cl"
+    }
+  ],
+  "和歌山県/白浜温泉": [
+    {
+      "name": "白浜",
+      "locality": "西牟婁郡白浜町",
+      "temperatureMax": 78.0,
+      "phMax": 8.0,
+      "quality": "Na-HCO_3"
+    }
+  ],
+  "和歌山県/湯の峰温泉": [
+    {
+      "name": "湯の峰",
+      "locality": "東牟婁郡本宮町",
+      "temperatureMax": 92.5,
+      "phMax": 7.7,
+      "quality": "含S-Na-HCO_3・Cl"
+    }
+  ],
+  "和歌山県/龍神温泉": [
+    {
+      "name": "龍神",
+      "locality": "日高郡龍神村",
+      "temperatureMax": 49.0,
+      "phMax": 8.0,
+      "quality": "Na-HCO_3"
+    }
+  ],
+  "和歌山県/渡瀬温泉": [
+    {
+      "name": "渡瀬",
+      "locality": "東牟婁郡本宮町",
+      "temperatureMax": 74.0,
+      "phMax": 7.6,
+      "quality": "Na-HCO_3・Cl"
+    }
+  ],
+  "鳥取県/皆生温泉": [
+    {
+      "name": "皆生",
+      "locality": "米子市",
+      "temperatureMax": 85.7,
+      "phMax": 8.5,
+      "quality": "Na・Ca-Cl"
+    }
+  ],
+  "鳥取県/はわい・東郷温泉": [
+    {
+      "name": "東郷",
+      "locality": "東伯郡東郷町",
+      "temperatureMax": 84.0,
+      "phMax": 7.9,
+      "quality": "Na・Ca-Cl・SO_4"
+    }
+  ],
+  "鳥取県/三朝温泉": [
+    {
+      "name": "三朝",
+      "locality": "東伯郡三朝町",
+      "temperatureMax": 76.0,
+      "phMax": 7.3,
+      "quality": "単純Rn泉"
+    }
+  ],
+  "島根県/玉造温泉": [
+    {
+      "name": "玉造",
+      "locality": "八束郡玉湯町",
+      "temperatureMax": 70.8,
+      "phMax": 8.1,
+      "quality": "Na・Ca-SO_4・Cl"
+    }
+  ],
+  "島根県/温泉津温泉": [
+    {
+      "name": "温泉津",
+      "locality": "邇摩郡温泉津町",
+      "temperatureMax": 51.0,
+      "phMax": 6.2,
+      "quality": "Na-Cl"
+    }
+  ],
+  "岡山県/奥津温泉": [
+    {
+      "name": "奥津",
+      "locality": "苫田郡奥津町",
+      "temperatureMax": 43.5,
+      "phMax": 9.4,
+      "quality": "(Na-HCO_3)"
+    }
+  ],
+  "岡山県/湯郷温泉": [
+    {
+      "name": "湯郷",
+      "locality": "英田郡美作町",
+      "temperatureMax": 42.9,
+      "phMax": 8.8,
+      "quality": "Na・Ca-Cl"
+    }
+  ],
+  "岡山県/湯原温泉郷": [
+    {
+      "name": "湯原",
+      "locality": "真庭郡湯原町",
+      "temperatureMax": 51.2,
+      "phMax": 9.0,
+      "quality": "(Na-Cl・HCO_3)"
+    }
+  ],
+  "広島県/宮島・宮浜の温泉": [
+    {
+      "name": "宮島",
+      "locality": "佐伯郡宮島町",
+      "temperatureMax": 14.0,
+      "phMax": 7.4,
+      "quality": "単純弱Rn泉"
+    }
+  ],
+  "広島県/湯来温泉": [
+    {
+      "name": "湯来",
+      "locality": "佐伯郡湯来町",
+      "temperatureMax": 28.1,
+      "phMax": 8.6,
+      "quality": "単純弱Rn泉"
+    }
+  ],
+  "山口県/川棚温泉": [
+    {
+      "name": "川棚",
+      "locality": "豊浦郡豊浦町",
+      "temperatureMax": 45.0,
+      "phMax": 8.3,
+      "quality": "含弱Rn-Ca・Na-Cl"
+    }
+  ],
+  "山口県/湯田温泉": [
+    {
+      "name": "湯田",
+      "locality": "山口市",
+      "temperatureMax": 62.5,
+      "phMax": 9.2,
+      "quality": "(Na-Cl・HCO_3)"
+    }
+  ],
+  "香川県/こんぴら温泉郷": [
+    {
+      "name": "こんぴら",
+      "locality": "仲多度郡琴平町",
+      "temperatureMax": 18.0,
+      "quality": "Ca・Na-HCO_3・Cl"
+    }
+  ],
+  "香川県/塩江温泉": [
+    {
+      "name": "塩江",
+      "locality": "香川郡塩江町",
+      "temperatureMax": 18.0,
+      "quality": "単純S泉(H_2S型)"
+    }
+  ],
+  "愛媛県/道後温泉": [
+    {
+      "name": "道後",
+      "locality": "松山市",
+      "temperatureMax": 54.2,
+      "phMax": 9.2,
+      "quality": "(Na-HCO_3・Cl)"
+    }
+  ],
+  "愛媛県/鈍川温泉": [
+    {
+      "name": "鈍川",
+      "locality": "越智郡玉川町",
+      "temperatureMax": 20.0,
+      "phMax": 9.2,
+      "quality": "(Na-HCO_3)"
+    }
+  ],
+  "福岡県/原鶴・筑後川温泉": [
+    {
+      "name": "原鶴",
+      "locality": "朝倉郡杷木町",
+      "temperatureMax": 42.0,
+      "phMax": 7.4
+    },
+    {
+      "name": "筑後川",
+      "locality": "浮羽郡浮羽町",
+      "temperatureMax": 34.4,
+      "phMax": 9.2,
+      "quality": "単純Rn泉"
+    }
+  ],
+  "福岡県/二日市温泉": [
+    {
+      "name": "二日市",
+      "locality": "筑紫野市",
+      "temperatureMax": 46.2,
+      "phMax": 8.9,
+      "quality": "単純Rn泉"
+    }
+  ],
+  "福岡県/船小屋温泉郷": [
+    {
+      "name": "船小屋",
+      "locality": "筑後市",
+      "temperatureMax": 20.0
+    }
+  ],
+  "福岡県/脇田温泉": [
+    {
+      "name": "脇田",
+      "locality": "鞍手郡若宮町",
+      "temperatureMax": 28.0
+    }
+  ],
+  "佐賀県/嬉野温泉": [
+    {
+      "name": "嬉野",
+      "locality": "藤津郡嬉野町",
+      "temperatureMax": 95.0,
+      "phMax": 7.8,
+      "quality": "Na-HCO_3・Cl"
+    }
+  ],
+  "佐賀県/武雄温泉": [
+    {
+      "name": "武雄",
+      "locality": "武雄市",
+      "temperatureMax": 65.6,
+      "phMax": 8.3,
+      "quality": "(Na-HCO_3)"
+    }
+  ],
+  "佐賀県/古湯・熊の川温泉": [
+    {
+      "name": "古湯",
+      "locality": "佐賀郡富士町",
+      "temperatureMax": 43.6,
+      "phMax": 9.1
+    },
+    {
+      "name": "熊の川",
+      "locality": "佐賀郡富士町",
+      "temperatureMax": 34.0,
+      "phMax": 9.1,
+      "quality": "単純弱Rn泉"
+    }
+  ],
+  "長崎県/雲仙温泉": [
+    {
+      "name": "雲仙",
+      "locality": "南高来郡小浜町",
+      "temperatureMax": 97.0,
+      "phMax": 2.2,
+      "quality": "酸性・含S-SO_4"
+    }
+  ],
+  "長崎県/小浜温泉": [
+    {
+      "name": "小浜",
+      "locality": "南高来郡小浜町",
+      "temperatureMax": 100.0,
+      "phMax": 8.3,
+      "quality": "Na-Cl"
+    }
+  ],
+  "熊本県/小田・田の原・満願寺温泉": [
+    {
+      "name": "小田",
+      "locality": "阿蘇郡南小国町",
+      "temperatureMax": 63.1,
+      "phMax": 8.3,
+      "quality": "Na-Cl・HCO_3・SO_4"
+    },
+    {
+      "name": "満願寺",
+      "locality": "阿蘇郡南小国町",
+      "temperatureMax": 42.1,
+      "phMax": 6.5,
+      "quality": "(Na・Ca-Cl・SO_4)"
+    }
+  ],
+  "熊本県/黒川温泉": [
+    {
+      "name": "黒川",
+      "locality": "阿蘇郡南小国町",
+      "temperatureMax": 97.1,
+      "phMax": 3.9,
+      "quality": "含S-Na-Cl(H_2S型)"
+    }
+  ],
+  "熊本県/玉名温泉": [
+    {
+      "name": "玉名",
+      "locality": "玉名市",
+      "temperatureMax": 51.4,
+      "phMax": 8.4,
+      "quality": "(Na-Cl)"
+    }
+  ],
+  "熊本県/杖立温泉": [
+    {
+      "name": "杖立",
+      "locality": "阿蘇郡小国町",
+      "temperatureMax": 98.5,
+      "phMax": 8.8,
+      "quality": "Na-Cl"
+    }
+  ],
+  "熊本県/人吉温泉": [
+    {
+      "name": "人吉",
+      "locality": "人吉市",
+      "temperatureMax": 48.2,
+      "phMax": 8.1,
+      "quality": "Na-HCO_3・Cl"
+    }
+  ],
+  "熊本県/日奈久温泉": [
+    {
+      "name": "日奈久",
+      "locality": "八代市",
+      "temperatureMax": 49.1,
+      "phMax": 8.5,
+      "quality": "(Na-Cl・HCO_3),Na-Cl"
+    }
+  ],
+  "熊本県/山鹿・平山温泉": [
+    {
+      "name": "山鹿",
+      "locality": "山鹿市",
+      "temperatureMax": 45.2,
+      "phMax": 10.0,
+      "quality": "(Na-HCO_3)"
+    }
+  ],
+  "大分県/長湯温泉": [
+    {
+      "name": "長湯",
+      "locality": "直入郡直入町",
+      "temperatureMax": 47.4,
+      "phMax": 6.8,
+      "quality": "Mg・Na-HCO_3"
+    }
+  ],
+  "大分県/日田温泉": [
+    {
+      "name": "日田",
+      "locality": "日田市",
+      "temperatureMax": 38.0,
+      "phMax": 7.8,
+      "quality": "(Na・Ca-HCO_3)"
+    }
+  ],
+  "大分県/湯平温泉": [
+    {
+      "name": "湯平",
+      "locality": "大分郡湯布院町",
+      "temperatureMax": 87.6,
+      "phMax": 7.02,
+      "quality": "Na-Cl・HCO_3"
+    }
+  ],
+  "大分県/由布院温泉": [
+    {
+      "name": "由布院",
+      "locality": "大分郡湯布院町",
+      "temperatureMax": 97.3,
+      "phMax": 9.0,
+      "quality": "Na-Cl・HCO_3"
+    }
+  ],
+  "宮崎県/青島温泉": [
+    {
+      "name": "青島",
+      "locality": "宮崎市",
+      "temperatureMax": 28.0,
+      "quality": "Na-HCO_3"
+    }
+  ]
+}

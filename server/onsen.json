@@ -200,5 +200,377 @@
         "url": "https://www.kurokawaonsen.or.jp/faq/"
       }
     ]
+  },
+  {
+    "id": "beppu",
+    "name": "别府温泉乡",
+    "japanese": "別府温泉郷",
+    "region": "九州冲绳",
+    "prefecture": "大分县",
+    "category": "经典名汤",
+    "qualities": [
+      "氯化物泉",
+      "碳酸氢盐泉"
+    ],
+    "summary": "别府八汤分布在市区各处，从铁轮的蒸汽巷到明矾的山坡浴场，各有不同风景。",
+    "highlights": [
+      "别府八汤",
+      "共同浴场"
+    ],
+    "theme": "cedar",
+    "sourceName": "八汤各有不同源泉，铁轮部分设施为氯化物泉，堀田部分设施为碳酸氢盐泉。",
+    "bath": "可参考别府八汤温泉道的参加设施名录，按浴场核实开放时间。",
+    "sources": [
+      {
+        "label": "别府市八汤指南",
+        "url": "https://www.city.beppu.oita.jp/sangyou/onsen/detail1.html"
+      },
+      {
+        "label": "别府八汤温泉道",
+        "url": "https://onsendo.beppu-navi.jp/"
+      }
+    ]
+  },
+  {
+    "id": "hakone",
+    "name": "箱根温泉",
+    "japanese": "箱根温泉",
+    "region": "关东甲信越",
+    "prefecture": "神奈川县",
+    "category": "经典名汤",
+    "qualities": [
+      "单纯泉",
+      "酸性泉",
+      "硫磺泉",
+      "碳酸氢盐泉"
+    ],
+    "summary": "箱根的温泉分散在山间与谷地。箱根汤本、宫之下和芦之湖周边各有不同的住宿和泡汤体验。",
+    "highlights": [
+      "箱根火山",
+      "多种泉质"
+    ],
+    "theme": "amber",
+    "sourceName": "箱根各温泉地及旅馆使用的源泉不同，协会列有单纯泉、酸性泉、硫磺泉等类型。",
+    "sources": [
+      {
+        "label": "箱根温泉旅馆协会泉质指南",
+        "url": "https://www.hakone-ryokan.or.jp/senshitsu/"
+      }
+    ]
+  },
+  {
+    "id": "dogo",
+    "name": "道后温泉",
+    "japanese": "道後温泉",
+    "region": "中国四国",
+    "prefecture": "爱媛县",
+    "category": "经典名汤",
+    "qualities": [],
+    "summary": "以松山市的道后温泉本馆为中心，可以步行逛商店街、泡外汤。",
+    "highlights": [
+      "道后温泉本馆",
+      "木造公共浴场"
+    ],
+    "theme": "stone",
+    "bath": "本馆是对外开放的公共浴场，具体浴区和服务可查看官方指南。",
+    "sources": [
+      {
+        "label": "道后温泉官方区域指南",
+        "url": "https://www.dogo.or.jp/experience/dogo-onsen-honkan/"
+      }
+    ]
+  },
+  {
+    "id": "atami",
+    "name": "热海温泉",
+    "japanese": "熱海温泉",
+    "region": "东海",
+    "prefecture": "静冈县",
+    "category": "经典名汤",
+    "qualities": [],
+    "summary": "相模湾边的温泉城市。市内各片区泉源丰富，可结合海滨散步选宿。",
+    "highlights": [
+      "海滨温泉",
+      "大汤间歇泉"
+    ],
+    "theme": "cedar",
+    "sourceName": "热海市内多处源泉为高温泉，具体泉质以所选浴场的分析书为准。",
+    "sources": [
+      {
+        "label": "热海市温泉资料",
+        "url": "https://www.city.atami.lg.jp/kanko/onsen/1001820.html"
+      }
+    ]
+  },
+  {
+    "id": "gero",
+    "name": "下吕温泉",
+    "japanese": "下呂温泉",
+    "region": "东海",
+    "prefecture": "岐阜县",
+    "category": "经典名汤",
+    "qualities": [
+      "单纯泉"
+    ],
+    "summary": "温泉旅馆沿飞驒川分布，街上有可短暂停留的足汤。",
+    "highlights": [
+      "飞驒川",
+      "足汤"
+    ],
+    "theme": "cedar",
+    "sourceName": "岐阜县观光站将下吕的代表性泉质列为碱性单纯温泉。",
+    "bath": "温泉街有日归入浴设施和足汤。",
+    "sources": [
+      {
+        "label": "岐阜县官方观光指南",
+        "url": "https://www.kankou-gifu.jp/article/detail_9.html"
+      }
+    ]
+  },
+  {
+    "id": "arima",
+    "name": "有马温泉",
+    "japanese": "有馬温泉",
+    "region": "关西北陆",
+    "prefecture": "兵库县",
+    "category": "经典名汤",
+    "qualities": [
+      "氯化物泉"
+    ],
+    "summary": "有马的金泉呈铁锈色，银泉清透。泡汤之后可以步行看旧街和泉源。",
+    "highlights": [
+      "金泉与银泉",
+      "外汤"
+    ],
+    "theme": "plum",
+    "sourceName": "氯化物泉标签对应含盐的金泉。银泉有不同源泉，需查看浴场说明。",
+    "bath": "温泉街设有金之汤、银之汤等公共浴场。",
+    "sources": [
+      {
+        "label": "神户官方有马地区指南",
+        "url": "https://www.feel-kobe.jp/area-guide/arima/"
+      }
+    ]
+  },
+  {
+    "id": "nyuto",
+    "name": "乳头温泉乡",
+    "japanese": "乳頭温泉郷",
+    "region": "东北",
+    "prefecture": "秋田县",
+    "category": "山野秘汤",
+    "qualities": [],
+    "summary": "田泽湖山区的温泉乡，林间散布多家温泉宿，适合把泡汤留作旅程的主要安排。",
+    "highlights": [
+      "田泽湖山区",
+      "林间温泉宿"
+    ],
+    "theme": "jade",
+    "access": "从 JR 田泽湖站乘乳头线巴士。休暇村官网给出的参考车程约 45 分钟。",
+    "season": "冬季田泽湖高原至温泉乡道路有积雪，宜核对住宿和巴士安排。",
+    "sources": [
+      {
+        "label": "休暇村乳头温泉乡交通",
+        "url": "https://www.qkamura.or.jp/sp/nyuto/access/index.asp?sp=0"
+      }
+    ]
+  },
+  {
+    "id": "kinosaki",
+    "name": "城崎温泉",
+    "japanese": "城崎温泉",
+    "region": "关西北陆",
+    "prefecture": "兵库县",
+    "category": "经典名汤",
+    "qualities": [],
+    "summary": "温泉街沿大谿川展开，可沿柳树和小桥步行，逐家体验外汤。",
+    "highlights": [
+      "外汤巡游",
+      "柳通"
+    ],
+    "theme": "plum",
+    "access": "搭乘 JR 到城崎温泉站，温泉街可步行到达。",
+    "bath": "各外汤有自己的营业时间和定休日，观光协会提供最新列表。",
+    "tattoo": "城崎温泉观光协会说明外汤允许有纹身的客人入浴。旅馆内汤请向旅馆另行确认。",
+    "sources": [
+      {
+        "label": "城崎温泉观光协会问答",
+        "url": "https://kinosaki-spa.gr.jp/faq/"
+      },
+      {
+        "label": "丰冈市外汤指南",
+        "url": "https://toyooka-tourism.com/itinerary/33354/"
+      }
+    ]
+  },
+  {
+    "id": "zao",
+    "name": "藏王温泉",
+    "japanese": "蔵王温泉",
+    "region": "东北",
+    "prefecture": "山形县",
+    "category": "经典名汤",
+    "qualities": [
+      "硫磺泉",
+      "酸性泉"
+    ],
+    "summary": "山坡上的温泉街有多处公共浴场。冬季可以安排缆车看树冰，回到温泉街泡汤。",
+    "highlights": [
+      "强酸性硫磺泉",
+      "冬季树冰"
+    ],
+    "theme": "jade",
+    "sourceName": "山形县观光站将藏王温泉的代表性泉质列为强酸性硫磺泉。",
+    "season": "冬季可安排树冰观赏，缆车运行与观赏条件按当日公告。",
+    "bath": "上汤、下汤、川原汤为温泉街的三处共同浴场。",
+    "sources": [
+      {
+        "label": "山形县官方藏王温泉指南",
+        "url": "https://yamagatakanko.com/attractions/detail_2766.html"
+      }
+    ]
+  },
+  {
+    "id": "jozankei",
+    "name": "定山溪温泉",
+    "japanese": "定山渓温泉",
+    "region": "北海道",
+    "prefecture": "北海道",
+    "category": "经典名汤",
+    "qualities": [
+      "氯化物泉"
+    ],
+    "summary": "温泉街沿丰平川分布，泉源多集中在月见桥附近的河岸和河床。",
+    "highlights": [
+      "丰平川",
+      "溪谷温泉"
+    ],
+    "theme": "blue",
+    "sourceName": "代表性泉质为钠氯化物泉。当地观光协会另列有个别源泉属碳酸氢盐泉。",
+    "sources": [
+      {
+        "label": "定山溪观光协会泉质资料",
+        "url": "https://jozankei.jp/about/quality/"
+      }
+    ]
+  },
+  {
+    "id": "kirishima",
+    "name": "雾岛温泉",
+    "japanese": "霧島温泉（霧島温泉郷、霧島神宮温泉郷、妙見・安楽温泉郷、日当山温泉郷）",
+    "region": "九州冲绳",
+    "prefecture": "鹿儿岛县",
+    "category": "经典名汤",
+    "qualities": [],
+    "summary": "报告将雾岛一带的多个温泉乡合并统计。丸尾一带可将山间泡汤与瀑布散步放在同一天。",
+    "highlights": [
+      "雾岛连山",
+      "丸尾瀑布"
+    ],
+    "theme": "cedar",
+    "access": "去丸尾一带可从 JR 雾岛神宫站换乘巴士。其他温泉乡请按具体设施查路线。",
+    "season": "丸尾周边一般在 11 月中旬进入赏红叶时段。",
+    "sources": [
+      {
+        "label": "鹿儿岛县官方丸尾地区指南",
+        "url": "https://www.kagoshima-kankou.com/guide/10092"
+      }
+    ]
+  },
+  {
+    "id": "okuhida",
+    "name": "奥飞驒温泉乡",
+    "japanese": "奥飛騨温泉郷",
+    "region": "东海",
+    "prefecture": "岐阜县",
+    "category": "经典名汤",
+    "qualities": [],
+    "summary": "平汤、福地、新平汤、栃尾、新穗高五处温泉地位于北阿尔卑斯山区，可按路线选择落脚点。",
+    "highlights": [
+      "北阿尔卑斯",
+      "山景露天浴"
+    ],
+    "theme": "cedar",
+    "sourceName": "五处温泉地有不同源泉，泉质需按旅馆或浴场查询。",
+    "season": "夏季可搭配高原活动，冬季可安排雪见泡汤，具体开放情况以设施信息为准。",
+    "sources": [
+      {
+        "label": "奥飞驒温泉乡官方网站",
+        "url": "https://okuhida.or.jp/"
+      },
+      {
+        "label": "岐阜县官方温泉指南",
+        "url": "https://www.kankou-gifu.jp/spot/detail_1213.html"
+      }
+    ]
+  },
+  {
+    "id": "tsukioka",
+    "name": "月冈温泉",
+    "japanese": "月岡温泉",
+    "region": "关东甲信越",
+    "prefecture": "新潟县",
+    "category": "经典名汤",
+    "qualities": [
+      "硫磺泉"
+    ],
+    "summary": "新发田的温泉街以翠绿色硫磺泉闻名，泡汤之余可以逛地酒店、点心店和足汤。",
+    "highlights": [
+      "翠绿硫磺泉",
+      "温泉街散步"
+    ],
+    "theme": "amber",
+    "sourceName": "新潟县观光站介绍的代表性泉质为硫磺泉。",
+    "bath": "温泉街有公共足汤；旅馆日归入浴以各设施规则为准。",
+    "sources": [
+      {
+        "label": "新潟县官方月冈温泉指南",
+        "url": "https://niigata-kankou.or.jp/spot/detail_11319.html"
+      }
+    ]
+  },
+  {
+    "id": "yufuin",
+    "name": "由布院温泉",
+    "japanese": "由布院温泉",
+    "region": "九州冲绳",
+    "prefecture": "大分县",
+    "category": "经典名汤",
+    "qualities": [],
+    "summary": "在由布岳山脚散步，沿温泉街走到金鳞湖。湖畔也有保留简朴风格的共同浴场。",
+    "highlights": ["金鳞湖", "由布岳"],
+    "theme": "cedar",
+    "bath": "金鳞湖畔的下ん湯是混浴共同浴场，浴场附近有供游客通行的步道。",
+    "sources": [
+      {
+        "label": "大分县官方下ん湯指南",
+        "url": "https://www.visit-oita.jp/spots/detail/4353"
+      }
+    ]
+  },
+  {
+    "id": "ibusuki",
+    "name": "指宿温泉",
+    "japanese": "指宿温泉",
+    "region": "九州冲绳",
+    "prefecture": "鹿儿岛县",
+    "category": "经典名汤",
+    "qualities": ["氯化物泉"],
+    "summary": "指宿沿海以天然砂浴闻名，温泉热加热沙滩，浴客可以在海边体验砂浴。",
+    "highlights": ["海滨砂浴", "日归体验"],
+    "theme": "cedar",
+    "sourceName": "当地旅馆资料将指宿天然砂浴温泉列为钠氯化物泉。",
+    "access": "砂乐会馆可从 JR 指宿站步行到达，指宿观光协会给出的参考时间约 20 分钟。",
+    "bath": "砂乐会馆提供日归砂浴和浴场。出发前查看当日受付时间。",
+    "sources": [
+      {
+        "label": "指宿观光协会砂乐指南",
+        "url": "https://ibusuki.or.jp/spa/sunamushi/post-38/"
+      },
+      {
+        "label": "指宿秀水园温泉资料",
+        "url": "https://www.syusuien.co.jp/spa.html"
+      }
+    ]
   }
 ]

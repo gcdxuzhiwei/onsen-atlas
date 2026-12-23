@@ -1,16 +1,17 @@
 import { createRoot } from 'react-dom/client';
 import { useEffect, useRef, useState } from 'react';
 import {
-  ArrowDown, ArrowRight, ArrowUpRight, Bookmark, Check, Compass, Droplets,
-  Flame, MapPin, Search, TrainFront, Waves, X,
+  ArrowDown, ArrowRight, ArrowUpRight, Bookmark, Check, ChevronDown, Droplets,
+  Flame, House, MapPin, Search, ShieldCheck, TrainFront, Waves, X,
 } from 'lucide-react';
-import type { Catalog, Onsen, OnsenSummary } from '../shared/types';
+import type { Catalog, GuideSection, OnsenDetail, OnsenSummary } from '../shared/types';
 import './style.css';
 
 type Visit = 'saved' | 'visited';
 type Visits = Record<string, Visit>;
 const storageKey = 'onsen-atlas:visits';
 const categories = ['全部温泉', '经典名汤', '山野秘汤', '我的足迹'];
+const pageSize = 24;
 
 function locationOf(onsen: OnsenSummary) {
   return onsen.region === onsen.prefecture ? onsen.region : onsen.region + ' · ' + onsen.prefecture;
@@ -33,6 +34,32 @@ async function load<T>(path: string, signal: AbortSignal): Promise<T> {
   return response.json() as Promise<T>;
 }
 
+function DetailSection({ title, section, Icon }: {
+  title: string;
+  section: GuideSection;
+  Icon: typeof Droplets;
+}) {
+  return (
+    <details className="trip-section">
+      <summary>
+        <span className="trip-icon"><Icon size={20} /></span>
+        <span className="trip-section-title"><strong>{title}</strong><small>{section.summary}</small></span>
+        <ChevronDown className="trip-chevron" size={18} />
+      </summary>
+      <dl>
+        {section.entries.map(({ label, text }) => <div key={label}>
+          <dt>{label}</dt><dd>{text}</dd>
+        </div>)}
+      </dl>
+      <div className="trip-links">
+        {section.links.map(({ url, label }) => <a key={url} href={url} target="_blank" rel="noreferrer">
+          {label}<ArrowUpRight size={14} />
+        </a>)}
+      </div>
+    </details>
+  );
+}
+
 function Detail({ onsen, close, visit, update }: {
   onsen: OnsenSummary;
   close: () => void;
@@ -40,7 +67,7 @@ function Detail({ onsen, close, visit, update }: {
   update: (status: Visit) => void;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
-  const [detail, setDetail] = useState<Onsen>();
+  const [detail, setDetail] = useState<OnsenDetail>();
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
 
@@ -52,7 +79,7 @@ function Detail({ onsen, close, visit, update }: {
 
   useEffect(() => {
     const request = new AbortController();
-    load<Onsen>('/api/onsen/' + encodeURIComponent(onsen.id), request.signal)
+    load<OnsenDetail>('/api/onsen/' + encodeURIComponent(onsen.id), request.signal)
       .then(setDetail)
       .catch(() => { if (!request.signal.aborted) setFailed(true); });
     return () => request.abort();
@@ -69,18 +96,22 @@ function Detail({ onsen, close, visit, update }: {
           {onsen.name !== onsen.japanese && <span>{onsen.japanese}</span>}
         </header>
         <div className="detail-content">
-          <p>{onsen.summary}</p>
-          <div className="tags">{onsen.qualities.map((quality) => <span key={quality}>{quality}</span>)}</div>
           {detail ? <>
-            <details open>
-              <summary><Droplets size={18} />泉质与源泉</summary>
-              <p>{detail.sourceName}</p>{detail.analysis && <p>{detail.analysis}</p>}
-            </details>
-            <details open><summary><TrainFront size={18} />怎么到达</summary><p>{detail.access}</p></details>
-            <details><summary><Waves size={18} />浴场与纹身规则</summary><p>{detail.bath}</p><p>{detail.tattoo}</p></details>
-            <details><summary><Compass size={18} />适游季节</summary><p>{detail.season}</p></details>
+            <dl className="trip-summary">
+              <div><dt>泉质记录</dt><dd>{detail.trip.quality}</dd></div>
+              <div><dt>枢纽耗时</dt><dd>{detail.trip.access}</dd></div>
+              <div><dt>停留与预算</dt><dd>{detail.trip.budget}</dd></div>
+              <div><dt>纹身政策</dt><dd>{detail.trip.tattoo}</dd></div>
+            </dl>
+            <div className="trip-sections">
+              <DetailSection title="泉质与泡汤指南" section={detail.trip.spring} Icon={Droplets} />
+              <DetailSection title="交通实操路线" section={detail.trip.route} Icon={TrainFront} />
+              <DetailSection title="纹身规则与适游季节" section={detail.trip.visit} Icon={ShieldCheck} />
+              <DetailSection title="必泡汤屋、旅馆与避坑指南" section={detail.trip.facilities} Icon={House} />
+            </div>
             <div className="sources">
               <strong>资料来源</strong>
+              {detail.survey?.revisitRank && <span>全国再访榜第 {detail.survey.revisitRank} 名</span>}
               {detail.sources.map(({ label, url }) => <a key={url} href={url} target="_blank" rel="noreferrer">{label}<ArrowUpRight size={14} /></a>)}
             </div>
           </> : failed
@@ -104,6 +135,7 @@ function App() {
   const [region, setRegion] = useState('');
   const [quality, setQuality] = useState('');
   const [query, setQuery] = useState('');
+  const [visible, setVisible] = useState(pageSize);
   const [selected, setSelected] = useState<OnsenSummary>();
   const [visits, setVisits] = useState(readVisits);
   const [storageFailed, setStorageFailed] = useState(false);
@@ -120,6 +152,7 @@ function App() {
     setRegion('');
     setQuality('');
     setQuery('');
+    setVisible(pageSize);
   }
 
   function updateVisit(id: string, status: Visit) {
@@ -140,7 +173,8 @@ function App() {
   const filtered = items.filter((item) => {
     const matchesCategory = category === '全部温泉'
       || (category === '我的足迹' ? Boolean(visits[item.id]) : item.category === category);
-    const searchFields = [item.name, item.japanese, item.region, item.prefecture, ...item.qualities, ...item.highlights];
+    const searchFields = [item.name, item.japanese, item.region, item.prefecture, item.survey?.name ?? '',
+      item.survey?.prefecture ?? '', ...item.qualities, ...item.highlights];
     return matchesCategory && (!region || item.region === region) && (!quality || item.qualities.includes(quality))
       && searchFields.some((value) => value.toLocaleLowerCase().includes(keyword));
   });
@@ -165,22 +199,22 @@ function App() {
         <section className="catalog" id="catalog">
           <div className="catalog-heading">
             <h2>探索温泉</h2>
-            <label className="search"><Search size={19} /><input type="search" value={query} placeholder="搜索温泉、地区或泉质" onChange={(event) => setQuery(event.target.value)} /></label>
+            <label className="search"><Search size={19} /><input type="search" value={query} placeholder="搜索温泉、地区或泉质" onChange={(event) => { setQuery(event.target.value); setVisible(pageSize); }} /></label>
           </div>
           <div className="filter-box">
             <div className="category-row">
-              {categories.map((name) => <button key={name} className={category === name ? 'current' : ''} onClick={() => setCategory(name)}>{name}</button>)}
+              {categories.map((name) => <button key={name} className={category === name ? 'current' : ''} onClick={() => { setCategory(name); setVisible(pageSize); }}>{name}</button>)}
             </div>
             <div className="filter-row">
               <strong>地区</strong>
               <div className="chips">
-                {['', ...(catalog?.regions ?? [])].map((name) => <button key={name} className={region === name ? 'current' : ''} onClick={() => setRegion(name)}>{name || '全部地区'}</button>)}
+                {['', ...(catalog?.regions ?? [])].map((name) => <button key={name} className={region === name ? 'current' : ''} onClick={() => { setRegion(name); setVisible(pageSize); }}>{name || '全部地区'}</button>)}
               </div>
             </div>
             <div className="filter-row">
               <strong>泉质</strong>
               <div className="chips">
-                {['', ...(catalog?.qualities ?? [])].map((name) => <button key={name} className={quality === name ? 'current' : ''} onClick={() => setQuality(name)}>{name || '全部泉质'}</button>)}
+                {['', ...(catalog?.qualities ?? [])].map((name) => <button key={name} className={quality === name ? 'current' : ''} onClick={() => { setQuality(name); setVisible(pageSize); }}>{name || '全部泉质'}</button>)}
               </div>
             </div>
           </div>
@@ -189,26 +223,29 @@ function App() {
           {failed && <div className="message">图鉴加载失败。 <button className="text-button" onClick={() => { setFailed(false); setAttempt(attempt + 1); }}>重试</button></div>}
           {catalog && !filtered.length && <div className="message">{category === '我的足迹' ? '当前条件下没有足迹。打开温泉详情即可收藏或打卡。' : '没有匹配的温泉，试试其他地区或泉质。'}</div>}
           <div className="cards">
-            {filtered.map((onsen) => (
+            {filtered.slice(0, visible).map((onsen) => (
               <article key={onsen.id} className="card">
                 <div className={'card-cover ' + onsen.theme}>
-                  <span className="card-category">{onsen.category}</span>
+                  {onsen.category && <span className="card-category">{onsen.category}</span>}
                   <div className="cover-mark"><Waves size={44} strokeWidth={1} /></div>
                   {visits[onsen.id] && <span className="visit">{visits[onsen.id] === 'visited' ? '已打卡' : '想去'}</span>}
                 </div>
                 <div className="card-body">
                   <div className="location"><MapPin size={14} />{locationOf(onsen)}</div>
                   <h3><button className="card-title" onClick={() => setSelected(onsen)}>{onsen.name}</button></h3>
-                  <div className="tags">{onsen.qualities.map((name) => <span key={name}>{name}</span>)}</div>
-                  <p>{onsen.summary}</p>
+                  {onsen.qualities.length > 0 && <div className="tags">{onsen.qualities.map((name) => <span key={name}>{name}</span>)}</div>}
+                  {onsen.summary && <p>{onsen.summary}</p>}
                   <div className="card-footer">
-                    <span>{onsen.highlights.join(' · ')}</span>
+                    <span>{onsen.highlights.join(' · ') || (onsen.survey?.revisitRank ? '全国再访榜第 ' + onsen.survey.revisitRank + ' 名' : '')}</span>
                     <button className="detail-link" onClick={() => setSelected(onsen)}>查看详情 <ArrowRight size={16} /></button>
                   </div>
                 </div>
               </article>
             ))}
           </div>
+          {filtered.length > visible && <div className="load-more">
+            <button className="secondary" onClick={() => setVisible(visible + pageSize)}>加载更多 <ArrowDown size={16} /></button>
+          </div>}
         </section>
       </main>
       {selected && <Detail key={selected.id} onsen={selected} close={() => setSelected(undefined)}

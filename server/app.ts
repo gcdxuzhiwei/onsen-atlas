@@ -1,7 +1,8 @@
 import { Controller, Get, Injectable, Module, NotFoundException, OnModuleDestroy, Param } from '@nestjs/common';
 import { DatabaseSync } from 'node:sqlite';
 import { Catalog, Onsen, OnsenSummary } from '../shared/types';
-import records from './onsen.json';
+import { records } from './catalog';
+import { withTripGuide } from './trip';
 
 @Injectable()
 class OnsenStore implements OnModuleDestroy {
@@ -10,10 +11,10 @@ class OnsenStore implements OnModuleDestroy {
   constructor() {
     this.db.exec('CREATE TABLE onsen (id TEXT PRIMARY KEY, position INTEGER NOT NULL, summary TEXT NOT NULL, detail TEXT NOT NULL)');
     const insert = this.db.prepare('INSERT INTO onsen VALUES (?, ?, ?, ?)');
-    (records as Onsen[]).forEach((record, position) => {
-      const { id, name, japanese, region, prefecture, category, qualities, summary, highlights, theme } = record;
+    records.forEach((record, position) => {
+      const { id, name, japanese, region, prefecture, category, qualities, summary, highlights, theme, survey } = record;
       insert.run(id, position, JSON.stringify({
-        id, name, japanese, region, prefecture, category, qualities, summary, highlights, theme,
+        id, name, japanese, region, prefecture, category, qualities, summary, highlights, theme, survey,
       } satisfies OnsenSummary), JSON.stringify(record));
     });
   }
@@ -31,7 +32,7 @@ class OnsenStore implements OnModuleDestroy {
   get(id: string): Onsen {
     const row = this.db.prepare('SELECT detail FROM onsen WHERE id = ?').get(id);
     if (!row) throw new NotFoundException('该温泉未收录');
-    return JSON.parse(String(row.detail)) as Onsen;
+    return withTripGuide(JSON.parse(String(row.detail)) as Onsen);
   }
 
   onModuleDestroy() {
